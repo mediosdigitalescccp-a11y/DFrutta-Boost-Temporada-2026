@@ -76,6 +76,7 @@ section.sec { padding: 46px 0 8px; scroll-margin-top: 70px; }
 .card .hint { margin: 0 0 14px; color: var(--muted); font-size: 12.5px; font-weight: 600; }
 .grid { display: grid; gap: 20px; }
 .g2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.grid > * { min-width: 0; }
 .g3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 
 /* Tarjetas de cifras */
@@ -92,6 +93,7 @@ section.sec { padding: 46px 0 8px; scroll-margin-top: 70px; }
 /* Racional y audiencias */
 .rac { display: grid; grid-template-columns: 1.3fr 1fr 1fr; gap: 20px; align-items: stretch; }
 .rac .card.r { background: var(--ink); color: #fff; overflow: hidden; display: grid; grid-template-columns: 1fr auto; gap: 10px; align-items: end; }
+.rac .card.r > div { align-self: start; padding-top: 6px; }
 .rac .card.r h3 { color: var(--ye); font-size: 22px; font-style: italic; }
 .rac .card.r p { margin: 8px 0 0; font-weight: 600; font-size: 14.5px; line-height: 1.6; }
 .rac .card.r img { width: 150px; margin: -10px -14px -24px 0; }
@@ -101,9 +103,9 @@ section.sec { padding: 46px 0 8px; scroll-margin-top: 70px; }
 .segc ul { list-style: none; margin: 0; padding: 12px 14px; border-radius: 16px; background: var(--bgc); display: grid; gap: 8px; }
 .segc li { display: grid; grid-template-columns: 18px 1fr; gap: 8px; font-size: 13px; font-weight: 700; line-height: 1.4; }
 .segc li svg { width: 17px; height: 17px; color: var(--c); margin-top: 1px; }
-.segc .res { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; margin-top: 12px; }
-.segc .res div { background: #fff; border: 2px solid var(--ink); border-radius: 12px; padding: 7px 8px; text-align: center; min-width: 0; }
-.segc .res small { display: block; font-size: 10px; font-weight: 800; text-transform: uppercase; color: var(--muted); }
+.segc .res { display: grid; grid-template-columns: 1fr; gap: 6px; margin-top: 12px; }
+.segc .res div { background: #fff; border: 2px solid var(--ink); border-radius: 12px; padding: 7px 12px; min-width: 0; display: flex; justify-content: space-between; align-items: center; gap: 10px; }
+.segc .res small { display: block; font-size: 11px; font-weight: 800; text-transform: uppercase; color: var(--muted); }
 .segc .res b { font-size: 15px; font-weight: 900; }
 
 /* KPI vs avance */
@@ -167,8 +169,8 @@ section.sec { padding: 46px 0 8px; scroll-margin-top: 70px; }
 .sgc dl div:nth-last-child(-n+3) { border-bottom: 0; }
 .sgc dt { font-size: 10.5px; font-weight: 800; text-transform: uppercase; color: var(--muted); }
 .sgc dd { margin: 3px 0 0; font-weight: 900; font-size: 17px; white-space: nowrap; }
-.seg { display: inline-flex; gap: 4px; background: var(--soft); border: 2px solid var(--ink); border-radius: 999px; padding: 3px; flex-wrap: wrap; }
-.seg button { font: inherit; font-weight: 800; font-size: 12px; border: 0; background: transparent; padding: 6px 12px; border-radius: 999px; cursor: pointer; color: var(--fg); }
+.seg { display: inline-flex; gap: 4px; background: var(--soft); border: 2px solid var(--ink); border-radius: 16px; padding: 4px; flex-wrap: wrap; max-width: 100%; }
+.seg button { font: inherit; font-weight: 800; font-size: 12px; border: 0; background: transparent; padding: 6px 12px; border-radius: 11px; cursor: pointer; color: var(--fg); }
 .seg button.on { background: var(--ink); color: #fff; }
 .chart { position: relative; height: 270px; }
 .chart svg { width: 100%; height: 100%; overflow: visible; }
@@ -190,6 +192,23 @@ section.sec { padding: 46px 0 8px; scroll-margin-top: 70px; }
 .cre .nm { font-weight: 900; font-size: 13px; word-break: break-word; }
 .cre .bd div { display: flex; justify-content: space-between; gap: 8px; font-size: 12.5px; font-weight: 600; color: var(--muted); }
 .cre .bd div b { color: var(--ink); font-weight: 900; }
+.cre2 { border: 3px solid var(--ink); border-radius: 20px; overflow: hidden; background: #fff; }
+.cre2 .fm { display: grid; grid-template-columns: 1fr .62fr; gap: 10px; padding: 12px; background: #0e2a52; align-items: end; }
+.cre2 figure { margin: 0; }
+.cre2 .th { position: relative; border-radius: 12px; overflow: hidden; border: 2px solid #fff; }
+.cre2 .th img { width: 100%; height: auto; }
+.cre2 .fmt { position: absolute; left: 8px; top: 8px; background: var(--ye); color: var(--ink); border: 2px solid var(--ink); border-radius: 999px; font-weight: 900; font-size: 11px; padding: 3px 9px; }
+.cre2 figcaption { color: #fff; font-weight: 800; font-size: 11.5px; text-align: center; margin-top: 6px; }
+.cre2 .bd { padding: 12px 14px; }
+.cre2 .nm { font-weight: 900; font-size: 13px; }
+.ct { width: 100%; border-collapse: collapse; margin-top: 8px; font-size: 12.5px; }
+.ct th { font-size: 10.5px; font-weight: 800; text-transform: uppercase; color: var(--muted); text-align: right; padding: 4px 6px; line-height: 1.25; }
+.ct td { text-align: right; padding: 7px 6px; font-weight: 800; border-top: 2px dashed var(--line); }
+.ct td:first-child { text-align: left; }
+.ct .sp { color: #fff; border: 2px solid var(--ink); border-radius: 999px; padding: 2px 8px; font-size: 11px; font-weight: 900; white-space: nowrap; }
+.ct tr.tt td { font-weight: 900; }
+.tblf { margin: 0 0 10px; }
+.card.pd { display: flex; flex-direction: column; } .card.pd .chart { flex: 1; min-height: 270px; }
 .aud { display: grid; grid-template-columns: 1.1fr 1fr 1fr; gap: 22px; }
 .aud h4 { margin: 0 0 10px; font-size: 12.5px; font-weight: 900; text-transform: uppercase; }
 .gs { margin-bottom: 12px; }
@@ -266,13 +285,13 @@ section.sec { padding: 46px 0 8px; scroll-margin-top: 70px; }
   .segc { margin-top: 26px; }
   .pace { flex-wrap: wrap; } .pace .days { flex-basis: 100%; order: 3; gap: 3px; }
   .irow { grid-template-columns: 1fr 84px 84px; row-gap: 8px; } .irow.tot { padding: 12px 10px; } .irow b { font-size: 13.5px; } .irow.tot { grid-template-columns: 1fr 84px 84px; } .irow .bar { grid-column: 1 / -1; order: 3; } .irow.hd span:nth-child(2) { display: none; } .irow.tot span:nth-child(2) { display: none; }
-  .segc .res { grid-template-columns: 1fr; gap: 6px; } .segc .res div { display: flex; justify-content: space-between; align-items: center; text-align: left; }
   .pban img.m { display: none; }
   .sgc dl { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .sgc dl div:nth-child(3n) { border-right: 2px dashed var(--line); } .sgc dl div:nth-child(2n) { border-right: 0; }
   .sgc dl div:nth-last-child(-n+3) { border-bottom: 2px dashed var(--line); } .sgc dl div:last-child { grid-column: 1 / -1; border-bottom: 0; }
   .close .wrap { grid-template-columns: 1fr; } .close .duo { width: 80%; margin: 0 auto; }
-  .chart { height: 240px; }
+  .chart { height: 240px; } .card.pd .chart { min-height: 240px; }
+  .ct { font-size: 11.5px; } .ct th { font-size: 9px; padding: 4px 3px; } .ct td { padding: 7px 3px; } .ct .sp { padding: 2px 6px; font-size: 10px; }
   .nav .brand img { height: 28px; }
 }
 </style>
@@ -340,10 +359,10 @@ section.sec { padding: 46px 0 8px; scroll-margin-top: 70px; }
     <div class="rac">
       <div class="card r"><div><h3>Racional</h3><p class="jx">Amplificar la visibilidad del contenido de temporada de DFrutta mediante un boost estratégico al video, maximizando su alcance y reproducciones para mantener a la marca presente en los momentos de consumo, celebración y disfrute durante la temporada festiva.</p></div><img src="img/panda.webp" alt=""></div>
       <div class="card segc" style="--c:var(--s1);--bgc:#ffe1e1"><img class="st" src="img/seg1.webp" alt="Segmento 1"><p class="jx">Jóvenes y adultos que buscan bebidas refrescantes para acompañar sus actividades cotidianas.</p>
-        <ul><li><svg><use href="#i-user"/></svg>Edades: 18 a 25 años</li><li><svg><use href="#i-tgt"/></svg>Intereses: reuniones con amigos, salidas y momentos de descanso</li><li><svg><use href="#i-bot"/></svg>SKU: 350 ml (lata y botella)</li></ul>
+        <ul><li><svg><use href="#i-user"/></svg>Edades: 18 a 25 años</li><li><svg><use href="#i-tgt"/></svg>Intereses: reuniones con amigos, salidas y momentos de descanso</li></ul>
         <div class="res" id="res-S1"></div></div>
       <div class="card segc" style="--c:var(--s2);--bgc:#ffe2bf"><img class="st" src="img/seg2.webp" alt="Segmento 2"><p class="jx">Padres y adultos que buscan bebidas para acompañar comidas y reuniones familiares.</p>
-        <ul><li><svg><use href="#i-user"/></svg>Edades: 26 a 50 años</li><li><svg><use href="#i-tgt"/></svg>Intereses: rendimiento, practicidad y formatos para compartir</li><li><svg><use href="#i-bot"/></svg>SKU: lata 350 ml y 3 litros</li></ul>
+        <ul><li><svg><use href="#i-user"/></svg>Edades: 26 a 50 años</li><li><svg><use href="#i-tgt"/></svg>Intereses: rendimiento, practicidad y formatos para compartir</li></ul>
         <div class="res" id="res-S2"></div></div>
     </div>
   </div></section>
@@ -384,7 +403,7 @@ section.sec { padding: 46px 0 8px; scroll-margin-top: 70px; }
       <div class="keys" id="keysDia"></div>
       <div class="chart" id="chDia"></div>
     </div>
-    <div class="card" style="margin-top:20px"><h3>Detalle diario</h3><p class="hint">Facebook e Instagram por segmento; TikTok por día. El alcance diario no se suma entre días ni segmentos.</p><div class="tscroll"><table class="tbl" id="tblDia"></table></div></div>
+    <div class="card" style="margin-top:20px"><div style="display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;align-items:center"><h3>Detalle diario</h3><div class="seg tblf" id="segTbl"></div></div><p class="hint">Facebook e Instagram por segmento; TikTok por día. El alcance diario no se suma entre días ni segmentos.</p><div class="tscroll"><table class="tbl" id="tblDia"></table></div></div>
   </div></section>
 
   <section class="sec" id="hallazgos"><div class="wrap">
@@ -403,7 +422,7 @@ section.sec { padding: 46px 0 8px; scroll-margin-top: 70px; }
   <div class="conf"><div class="wrap"><svg><use href="#i-lock"/></svg><span><b>Información confidencial.</b> Elaborado por CCCP UM Nicaragua para DFrutta. Prohibida su distribución sin autorización.</span></div></div>
 </footer>
 
-<script src="datos.js?v=202612222030"></script>
+<script src="datos.js?v=202612222130"></script>
 <script>
 (() => {
   const D = window.DF;
@@ -477,10 +496,8 @@ section.sec { padding: 46px 0 8px; scroll-margin-top: 70px; }
 
   // Secciones de Facebook e Instagram
   const META = { fb: { d: 'Video de temporada · Alcance · Advantage+', m: 'img/panda.webp' }, ig: { d: 'Video de temporada · Alcance · Advantage+', m: 'img/duo.webp' } };
-  const FMT = (img) => img === '958293898' ? '9:16' : '1:1';
   const platSec = (k) => { const p = P[k], col = PC[k];
-    const cre = {}; p.creativos.forEach((c) => { const key = c.img; (cre[key] = cre[key] || { img: c.img, anuncio: c.anuncio, segs: new Set(), imp: 0, inter: 0, dias: new Set() }); const o = cre[key]; o.segs.add(c.seg); o.imp += c.impresiones; o.inter += c.interacciones; o.dias.add(c.fecha); });
-    const ctot = sum(Object.values(cre), 'imp');
+    const crs = {}; ['S1', 'S2'].forEach((sg) => { const r = p.creativos.filter((c) => c.seg === sg); crs[sg] = { imp: sum(r, 'impresiones'), inter: sum(r, 'interacciones') }; });
     const gen = (s) => { const g = p.genero.filter((x) => x.conjunto === s && x.seg !== 'Desconocido'), t = sum(g, 'v'); return { m: sum(g.filter((x) => x.seg === 'Mujer'), 'v') / t, h: sum(g.filter((x) => x.seg === 'Hombre'), 'v') / t }; };
     const et = sum(p.edad, 'v'), emx = Math.max(...p.edad.map((e) => e.v)), rt = sum(p.region, 'v'), rg = p.region.slice(0, 6), rmx = rg[0].v;
     return `<div class="pban" style="--c:${col}">${icon(k, 'ic')}<div><h2>${PN[k]}</h2><p>${META[k].d}</p></div><img class="m" src="${META[k].m}" alt=""></div>
@@ -490,9 +507,10 @@ section.sec { padding: 46px 0 8px; scroll-margin-top: 70px; }
         <div class="segcmp">${['S1', 'S2'].map((s) => { const o = p.S[s]; return `<div class="sgc" style="--c:${SEGC[s]}"><div class="top"><img src="${SEGI[s]}" alt="${SEGN[s]}"><b>${SEGN[s]}<small>${SEGD[s]}</small></b></div><dl>
           ${[['Alcance', F.int(o.alcance)], ['Impresiones', F.int(o.imp)], ['Frecuencia', F.d2(o.frec)], ['Reproducciones', F.int(o.rep)], ['Interacciones', F.int(o.inter)], ['% interacción', F.pct1(o.tasa)], ['ThruPlay', F.int(o.thru)], ['CPM', F.usd(o.cpm)], ['Consumo', F.usd(o.costo)]].map(([a, b]) => `<div><dt>${a}</dt><dd class="num">${b}</dd></div>`).join('')}</dl></div>`; }).join('')}</div></div>
       <div class="grid g2" style="margin-bottom:20px">
-        <div class="card"><div style="display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;align-items:center"><h3>Por día</h3><div class="seg" data-p="${k}"></div></div><div class="keys"><span style="--k:var(--s1)">Segmento 1</span><span style="--k:var(--s2)">Segmento 2</span>${ultCurso ? '<span class="cur">Día en curso</span>' : ''}</div><div class="chart" id="ch-${k}"></div></div>
-        <div class="card"><h3>Creativos</h3><p class="hint">Mismo video en dos formatos; cada tarjeta muestra los resultados de su versión.</p><div class="cres">${Object.values(cre).sort((a, b) => b.imp - a.imp).map((c) => `<article class="cre" style="--c:${col}"><div class="th"><img src="img/cre_${c.img}.jpg" alt="Video de temporada ${FMT(c.img)}" loading="lazy"><span class="fmt">${FMT(c.img)}</span><span class="rd">${[...c.segs].sort().map((s) => `<span style="background:${SEGC[s]}">${s.replace('S', 'Seg. ')}</span>`).join('')}</span></div>
-          <div class="bd"><span class="nm">${esc(c.anuncio)} · ${FMT(c.img)}</span><div><span>Impresiones</span><b class="num">${F.int(c.imp)}</b></div><div><span>Interacciones</span><b class="num">${F.int(c.inter)}</b></div><div><span>% interacción</span><b class="num">${F.pct1(c.inter / c.imp)}</b></div><div><span>Participación</span><b class="num">${F.pct(c.imp / ctot)}</b></div></div></article>`).join('')}</div></div>
+        <div class="card pd"><div style="display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;align-items:center"><h3>Por día</h3><div class="seg" data-p="${k}"></div></div><div class="keys"><span style="--k:var(--s1)">Segmento 1</span><span style="--k:var(--s2)">Segmento 2</span>${ultCurso ? '<span class="cur">Día en curso</span>' : ''}</div><div class="chart" id="ch-${k}"></div></div>
+        <div class="card"><h3>Creativo</h3><p class="hint">Un anuncio por segmento con el video en sus dos formatos: cuadrado (1:1) para el feed y vertical (9:16) para Reels e Historias. Meta entrega cada formato según la ubicación y reporta los resultados por anuncio, no por formato.</p>
+          <article class="cre2" style="--c:${col}"><div class="fm">${[['975981085', '1:1', 'Feed'], ['958293898', '9:16', 'Reels e Historias']].map(([im, f, u]) => `<figure><div class="th"><img src="img/cre_${im}.jpg" alt="Video de temporada ${f}"><span class="fmt">${f}</span></div><figcaption>${u}</figcaption></figure>`).join('')}</div>
+          <div class="bd"><span class="nm">${esc(p.creativos[0].anuncio)} · Video de temporada</span><table class="ct"><thead><tr><th></th><th>Impresiones</th><th>Interacciones</th><th>% interacción</th></tr></thead><tbody>${['S1', 'S2'].map((s) => { const o = crs[s]; return `<tr><td><span class="sp" style="background:${SEGC[s]}">${s.replace('S', 'Seg. ')}</span></td><td class="num">${F.int(o.imp)}</td><td class="num">${F.int(o.inter)}</td><td class="num">${F.pct1(o.inter / o.imp)}</td></tr>`; }).join('')}<tr class="tt"><td>Total</td><td class="num">${F.int(crs.S1.imp + crs.S2.imp)}</td><td class="num">${F.int(crs.S1.inter + crs.S2.inter)}</td><td class="num">${F.pct1((crs.S1.inter + crs.S2.inter) / (crs.S1.imp + crs.S2.imp))}</td></tr></tbody></table></div></article></div>
       </div>
       <div class="card"><h3>Audiencia</h3><p class="hint">Alcance por género (por segmento), edad y región.</p><div class="aud">
         <div><h4>Género por segmento</h4>${['S1', 'S2'].map((s) => { const g = gen(s); return `<div class="gs"><div class="lb"><span>${SEGN[s]}</span><span>${F.int(p.S[s].alcance)} de alcance</span></div><div class="gbar"><i style="width:${g.m * 100}%;background:${col}">Mujer ${F.pct(g.m)}</i><i style="width:${g.h * 100}%;background:var(--ink)">Hombre ${F.pct(g.h)}</i></div></div>`; }).join('')}</div>
@@ -538,14 +556,14 @@ section.sec { padding: 46px 0 8px; scroll-margin-top: 70px; }
     bars(document.getElementById('chDia'), fechas, ser.map(([k, s, , c]) => ({ c, v: fechas.map((f) => valDia(k, s, f, m)) })), fmtM(m), (i) => [F.fecha(fechas[i]) + (enCurso(fechas[i]) ? ' (en curso)' : ''), ...ser.map(([k, s, n]) => `${n}: ${m === 'costo' ? F.usd(valDia(k, s, fechas[i], m)) : F.int(valDia(k, s, fechas[i], m))}`)]); };
   { const el = document.getElementById('segDia'); el.innerHTML = MD.map(([a, b]) => `<button data-m="${a}" class="${a === state.dia ? 'on' : ''}">${b}</button>`).join('');
     el.addEventListener('click', (e) => { const b = e.target.closest('button'); if (!b) return; state.dia = b.dataset.m; el.querySelectorAll('button').forEach((x) => x.classList.toggle('on', x === b)); drawDia(); }); }
-  document.getElementById('tblDia').innerHTML = '<thead><tr><th>Fecha</th><th>Plataforma</th><th>Segmento</th><th>Alcance</th><th>Impresiones</th><th>Reproducciones</th><th>Interacciones</th><th>CPM</th><th>Consumo</th></tr></thead><tbody>'
-    + fechas.flatMap((f) => [...['fb', 'ig'].flatMap((k) => ['S1', 'S2'].map((s) => { const r = P[k].diario.find((x) => x.fecha === f && x.seg === s); return r ? `<tr class="${enCurso(f) ? 'cur' : ''}"><td>${F.fecha(f)}${enCurso(f) ? ' (en curso)' : ''}</td><td>${PN[k]}</td><td>${SEGN[s]}</td><td class="num">${F.int(r.alcance)}</td><td class="num">${F.int(r.impresiones)}</td><td class="num">${F.int(r.reproducciones)}</td><td class="num">${F.int(r.interacciones)}</td><td class="num">${F.usd(r.costo / r.impresiones * 1000)}</td><td class="num">${F.usd(r.costo)}</td></tr>` : ''; })),
-      ...TT.diario.filter((r) => r.fecha === f).map((r) => `<tr><td>${F.fecha(f)}</td><td>TikTok</td><td>Todo el público</td><td>—</td><td>—</td><td class="num">${F.int(r.views)} views</td><td class="num">${F.int(r.seguidores)} seguidores</td><td>—</td><td class="num">${F.usd(r.costo)}</td></tr>`)]).join('') + '</tbody>';
+  const drawTbl = (pl) => { document.getElementById('tblDia').innerHTML = '<thead><tr><th>Fecha</th><th>Plataforma</th><th>Segmento</th><th>Alcance</th><th>Impresiones</th><th>Reproducciones</th><th>Interacciones</th><th>CPM</th><th>Consumo</th></tr></thead><tbody>'
+    + fechas.flatMap((f) => [...['fb', 'ig'].filter((k) => pl === 'all' || pl === k).flatMap((k) => ['S1', 'S2'].map((s) => { const r = P[k].diario.find((x) => x.fecha === f && x.seg === s); return r ? `<tr class="${enCurso(f) ? 'cur' : ''}"><td>${F.fecha(f)}${enCurso(f) ? ' (en curso)' : ''}</td><td>${PN[k]}</td><td>${SEGN[s]}</td><td class="num">${F.int(r.alcance)}</td><td class="num">${F.int(r.impresiones)}</td><td class="num">${F.int(r.reproducciones)}</td><td class="num">${F.int(r.interacciones)}</td><td class="num">${F.usd(r.costo / r.impresiones * 1000)}</td><td class="num">${F.usd(r.costo)}</td></tr>` : ''; })),
+      ...TT.diario.filter((r) => r.fecha === f && (pl === 'all' || pl === 'tt')).map((r) => `<tr><td>${F.fecha(f)}</td><td>TikTok</td><td>Todo el público</td><td>—</td><td>—</td><td class="num">${F.int(r.views)} views</td><td class="num">${F.int(r.seguidores)} seguidores</td><td>—</td><td class="num">${F.usd(r.costo)}</td></tr>`)]).join('') + '</tbody>'; };
+  { const el = document.getElementById('segTbl'); el.innerHTML = [['all', 'Todas'], ['fb', 'Facebook'], ['ig', 'Instagram'], ['tt', 'TikTok']].map(([a, b], i) => `<button data-m="${a}" class="${i ? '' : 'on'}">${b}</button>`).join('');
+    el.addEventListener('click', (e) => { const b = e.target.closest('button'); if (!b) return; el.querySelectorAll('button').forEach((x) => x.classList.toggle('on', x === b)); drawTbl(b.dataset.m); }); drawTbl('all'); }
 
   // Hallazgos estratégicos
   { const fb = P.fb, ig = P.ig, igDif = 1 - ig.cpm / PLAN.ig.cpm, fbDif = 1 - fb.cpm / PLAN.fb.cpm;
-    const igS = ig.S, fbS = fb.S, v916 = Object.values(ig.creativos.reduce((a, c) => { (a[c.img] = a[c.img] || { img: c.img, imp: 0, inter: 0 }); a[c.img].imp += c.impresiones; a[c.img].inter += c.interacciones; return a; }, {}));
-    const vert = v916.find((c) => c.img === '958293898'), sq = v916.find((c) => c.img !== '958293898');
     const e1834 = sum(fb.edad.filter((e) => /^(18|25)/.test(e.seg)), 'v') / sum(fb.edad, 'v'), mga = (fb.region.find((r) => r.seg === 'Managua') || { v: 0 }).v / sum(fb.region, 'v');
     const ttMga = (TT.region.find((r) => r.seg === 'Managua') || { v: 0 }).v, tt2534 = (TT.edad.find((e) => e.seg === '25-34') || { v: 0 }).v;
     const mejorSeg = (o) => (o.S.S2.tasa > o.S.S1.tasa ? 'S2' : 'S1');
@@ -554,10 +572,10 @@ section.sec { padding: 46px 0 8px; scroll-margin-top: 70px; }
         'Con este costo, el presupuesto de Instagram puede superar la meta de alcance; se puede sumar frecuencia hacia +2 en las fechas de mayor consumo (24, 25 y 31 dic).'],
       ['El video se reproduce', 'var(--or)', `En Meta, el video suma <b>${F.int(fb.T.rep + ig.T.rep)}</b> reproducciones: el <b>${F.pct(fb.T.repTasa)}</b> de las impresiones en Facebook y el <b>${F.pct(ig.T.repTasa)}</b> en Instagram. La pieza navideña con el panda y el alien detiene el scroll.`,
         'Mantener el video como pieza central y, si se produce una versión corta, abrir con los personajes en los primeros segundos para sumar reproducciones completas (ThruPlay).'],
-      ['Formato vertical en Instagram', 'var(--pu)', vert && sq ? `La versión vertical 9:16 logra <b>${F.pct1(vert.inter / vert.imp)}</b> de interacción frente a <b>${F.pct1(sq.inter / sq.imp)}</b> del formato cuadrado en Instagram: el formato nativo de Reels e Historias conecta mejor.` : 'El video se adapta a los formatos nativos de cada ubicación de Instagram.',
-        'Priorizar el 9:16 en Instagram para ambos segmentos y reservar el 1:1 para el feed de Facebook.'],
+      ['Interacción a bajo costo', 'var(--pu)', `Cada interacción cuesta <b>${F.usd(fb.T.costo / fb.T.inter)}</b> en Facebook y <b>${F.usd(ig.T.costo / ig.T.inter)}</b> en Instagram: el video genera <b>${F.int(fb.T.inter + ig.T.inter)}</b> interacciones en Meta con un consumo de ${F.usd(fb.T.costo + ig.T.costo)}.`,
+        'Aprovechar este costo para mantener activa la conversación en las fechas clave, respondiendo comentarios y reforzando el mensaje de temporada.'],
       [mejorSeg(ig) === 'S2' ? 'Familias que interactúan' : 'Jóvenes que interactúan', SEGC[mejorSeg(ig)], `En Instagram, el ${SEGN[mejorSeg(ig)]} (${SEGD[mejorSeg(ig)].toLowerCase()}) tiene una tasa de interacción de <b>${F.pct1(ig.S[mejorSeg(ig)].tasa)}</b> frente a <b>${F.pct1(ig.S[mejorSeg(ig) === 'S1' ? 'S2' : 'S1'].tasa)}</b> del otro segmento; en Facebook ambos segmentos rondan el <b>${F.pct1(fb.T.tasa)}</b>.`,
-        mejorSeg(ig) === 'S2' ? 'Reforzar con el Segmento 2 los momentos de comidas y reuniones familiares de Navidad y Año Nuevo, destacando la presentación de 3 litros para compartir.' : 'Reforzar con el Segmento 1 las salidas y reuniones con amigos de fin de año, destacando la presentación de 350 ml para llevar.'],
+        mejorSeg(ig) === 'S2' ? 'Reforzar con el Segmento 2 los momentos de comidas y reuniones familiares de Navidad y Año Nuevo, con un mensaje de compartir en familia.' : 'Reforzar con el Segmento 1 las salidas y reuniones con amigos de fin de año, con un mensaje fresco para compartir con amigos.'],
       ['Facebook como motor de conversación', 'var(--fb)', `Facebook genera <b>${F.int(fb.T.inter)}</b> interacciones, con una tasa de <b>${F.pct1(fb.T.tasa)}</b>, y concentra el <b>${F.pct(fb.T.inter / (fb.T.inter + ig.T.inter))}</b> de la conversación de Meta con la misma inversión que Instagram.`,
         'Aprovechar la conversación en Facebook con respuestas de la marca en los comentarios y una publicación de seguimiento cerca de Año Nuevo.'],
       ['TikTok arranca con fuerza', 'var(--tt-r)', `En su primer día, TikTok suma <b>${F.int(TTT.views)}</b> views (<b>${F.pct(TTT.views / PLAN.tt.views)}</b> de la meta) y <b>${F.int(TTT.seg)}</b> nuevos seguidores (<b>${F.pct(TTT.seg / PLAN.tt.seguidores)}</b>), a <b>${F.usd4(TTT.cpv)}</b> por view. El <b>${F.pct(tt2534)}</b> del público tiene entre 25 y 34 años y el <b>${F.pct(ttMga)}</b> está en Managua.`,
@@ -573,6 +591,7 @@ section.sec { padding: 46px 0 8px; scroll-margin-top: 70px; }
   addEventListener('scroll', () => requestAnimationFrame(() => { spy(); grow(); }), { passive: true });
   const layout = () => { drawPlat('fb'); drawPlat('ig'); drawDia(); grow(); spy(); };
   layout(); setTimeout(grow, 300);
+  document.querySelectorAll('.cre2 img').forEach((i) => { if (!i.complete) i.addEventListener('load', () => { drawPlat('fb'); drawPlat('ig'); }); });
   let w = innerWidth, t; addEventListener('resize', () => { clearTimeout(t); t = setTimeout(() => { if (innerWidth !== w) { w = innerWidth; layout(); } }, 150); });
 })();
 </script>
