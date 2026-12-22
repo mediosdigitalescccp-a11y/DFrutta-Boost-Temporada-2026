@@ -1,0 +1,580 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DFrutta · Boost de Temporada · Reporte de pauta digital</title>
+<meta name="description" content="Reporte de pauta digital del Boost de Temporada de DFrutta en Facebook, Instagram y TikTok.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="DFrutta · Boost de Temporada">
+<meta property="og:description" content="Reporte de pauta digital · Facebook, Instagram y TikTok · CCCP UM Nicaragua">
+<meta property="og:image" content="https://mediosdigitalescccp-a11y.github.io/DFrutta-Boost-Temporada-2026/img/preview.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="676">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#3f9a12">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,400;0,500;0,600;0,700;0,800;0,900;1,800;1,900&display=swap" rel="stylesheet">
+<style>
+:root {
+  --lime: #8fdc1f; --g1: #6cc417; --g2: #3f9a12; --g3: #1f6b12; --ink: #0d3308; --ye: #ffd60a; --or: #ff8a00; --re: #e8202a; --pk: #ff4f7b; --pu: #9b5cf6;
+  --fb: #1877f2; --ig: #d62976; --tt: #111111; --tt-c: #25f4ee; --tt-r: #fe2c55; --s1: #e8202a; --s2: #ff8a00;
+  --card: #ffffff; --soft: #f3fbe8; --line: #dcebcb; --fg: #13240f; --muted: #4f6644;
+  --sh: 6px 6px 0 var(--ink);
+}
+* { box-sizing: border-box; -webkit-hyphens: none; hyphens: none; }
+html { scroll-behavior: smooth; }
+body { margin: 0; font-family: Montserrat, Arial, sans-serif; color: var(--fg); background: #4fae16 url(img/bg_rayos.webp) center top / cover fixed; }
+body::before { content: ''; position: fixed; inset: 0; z-index: -1; background: radial-gradient(circle at 20% 10%, rgba(255, 255, 255, .16), transparent 45%), linear-gradient(180deg, rgba(63, 154, 18, .25), rgba(31, 107, 18, .45)); }
+img { max-width: 100%; display: block; }
+.wrap { max-width: 1240px; margin: 0 auto; padding: 0 20px; }
+.num { font-variant-numeric: tabular-nums; }
+.jx { text-align: justify; }
+
+/* Navegación */
+.nav { position: sticky; top: 0; z-index: 50; background: var(--ink); border-bottom: 4px solid var(--ye); }
+.nav .wrap { display: flex; align-items: center; gap: 14px; height: 58px; }
+.nav .brand { display: flex; align-items: center; gap: 10px; flex: none; }
+.nav .brand img { height: 34px; width: auto; }
+.nav .links { display: flex; gap: 4px; overflow-x: auto; scrollbar-width: none; flex: 1; }
+.nav .links::-webkit-scrollbar { display: none; }
+.nav a { color: #e9ffd2; text-decoration: none; font-weight: 800; font-size: 12.5px; padding: 8px 12px; border-radius: 999px; white-space: nowrap; transition: background .2s, color .2s; }
+.nav a:hover { background: rgba(255, 255, 255, .12); }
+.nav a.on { background: var(--ye); color: var(--ink); }
+
+/* Portada */
+.hero { position: relative; overflow: hidden; background: url(img/bg_rayos2.webp) center / cover; border-bottom: 6px solid var(--ink); }
+.hero::after { content: ''; position: absolute; left: 0; right: 0; bottom: 0; height: 90px; background: linear-gradient(transparent, rgba(13, 51, 8, .25)); pointer-events: none; }
+.hero .wrap { position: relative; z-index: 1; display: grid; grid-template-columns: 1.05fr .95fr; align-items: center; gap: 24px; min-height: 560px; padding-top: 36px; padding-bottom: 36px; }
+.um { display: inline-flex; background: var(--ink); border: 3px solid var(--ink); border-radius: 16px; padding: 8px 14px; box-shadow: 4px 4px 0 var(--ink); }
+.um img { height: 34px; width: auto; }
+.hero .logo { width: min(400px, 78%); margin: 22px 0 6px; filter: drop-shadow(5px 6px 0 rgba(13, 51, 8, .35)); }
+.bubble { display: inline-block; background: #fff; border: 5px solid var(--ink); border-radius: 18px; padding: 14px 26px 16px; transform: rotate(-2deg); box-shadow: 8px 8px 0 var(--ink); position: relative; }
+.bubble::after { content: ''; position: absolute; left: -26px; bottom: 18px; border: 16px solid transparent; border-right: 26px solid var(--ink); }
+.bubble b { display: block; font-weight: 900; font-style: italic; font-size: clamp(30px, 4.6vw, 56px); line-height: .95; text-transform: uppercase; letter-spacing: -.5px; }
+.bubble b:last-child { color: var(--lime); -webkit-text-stroke: 2px var(--ink); paint-order: stroke fill; font-size: clamp(36px, 5.6vw, 68px); }
+.hero .sub { margin: 22px 0 14px; color: #fff; font-weight: 900; font-size: clamp(16px, 1.8vw, 21px); text-shadow: 2px 2px 0 var(--ink); }
+.chips { display: flex; flex-wrap: wrap; gap: 8px; }
+.chip { display: inline-flex; align-items: center; gap: 6px; background: var(--ye); color: var(--ink); border: 3px solid var(--ink); border-radius: 999px; padding: 6px 13px; font-weight: 800; font-size: 13px; box-shadow: 3px 3px 0 var(--ink); }
+.chip.w { background: #fff; }
+.chip .dot { width: 9px; height: 9px; border-radius: 50%; background: var(--re); animation: pulse 1.4s infinite; }
+@keyframes pulse { 50% { opacity: .25; } }
+.hero-art { position: relative; height: 100%; min-height: 440px; }
+.hero-art .duo { position: absolute; right: 2%; bottom: -6px; width: 82%; animation: bob 4s ease-in-out infinite; filter: drop-shadow(0 18px 18px rgba(0, 0, 0, .25)); }
+.hero-art .bot { position: absolute; left: -2%; bottom: 0; width: 44%; animation: bob 3.2s ease-in-out .6s infinite; filter: drop-shadow(0 12px 12px rgba(0, 0, 0, .25)); }
+.hero-art .burst { position: absolute; right: 6%; top: 4%; width: 120px; height: 120px; }
+@keyframes bob { 50% { transform: translateY(-12px) rotate(-1deg); } }
+@media (prefers-reduced-motion: reduce) { .hero-art .duo, .hero-art .bot, .chip .dot, .spark { animation: none !important; } }
+
+/* Secciones */
+section.sec { padding: 46px 0 8px; scroll-margin-top: 70px; }
+.sh { display: flex; align-items: center; gap: 14px; margin: 0 0 18px; flex-wrap: wrap; }
+.sh .n { flex: none; display: grid; place-items: center; width: 50px; height: 50px; border-radius: 50%; background: var(--ye); border: 4px solid var(--ink); font-weight: 900; font-size: 20px; color: var(--ink); box-shadow: 4px 4px 0 var(--ink); transform: rotate(-6deg); }
+.sh h2 { margin: 0; font-weight: 900; font-style: italic; text-transform: uppercase; font-size: clamp(26px, 3.6vw, 42px); color: #fff; letter-spacing: -.3px; -webkit-text-stroke: 7px var(--ink); paint-order: stroke fill; line-height: 1.05; }
+.sh p { margin: 0; flex-basis: 100%; color: #fff; font-weight: 700; font-size: 14.5px; text-shadow: 1px 1px 0 var(--ink); }
+.card { background: var(--card); border: 3px solid var(--ink); border-radius: 24px; box-shadow: var(--sh); padding: 20px; position: relative; }
+.card h3 { margin: 0 0 4px; font-weight: 900; font-size: 17px; text-transform: uppercase; letter-spacing: .2px; }
+.card .hint { margin: 0 0 14px; color: var(--muted); font-size: 12.5px; font-weight: 600; }
+.grid { display: grid; gap: 20px; }
+.g2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.g3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+
+/* Tarjetas de cifras */
+.tiles { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 14px; }
+.tile { background: #fff; border: 3px solid var(--ink); border-radius: 20px; padding: 14px 14px 13px; box-shadow: 5px 5px 0 var(--ink); position: relative; overflow: hidden; container-type: inline-size; min-width: 0; transition: transform .2s; }
+.tile:hover { transform: translate(-2px, -2px); }
+.tile::before { content: ''; position: absolute; left: 0; top: 0; right: 0; height: 7px; background: var(--c, var(--g1)); }
+.tile small { display: flex; align-items: center; gap: 6px; font-weight: 800; font-size: 11.5px; text-transform: uppercase; color: var(--muted); min-height: 2.6em; line-height: 1.3; }
+.tile small svg { width: 16px; height: 16px; flex: none; }
+.tile b { display: block; font-weight: 900; font-size: clamp(18px, 13cqi, 30px); line-height: 1.1; margin: 4px 0 4px; white-space: nowrap; color: var(--ink); }
+.tile span { font-size: 12px; font-weight: 600; color: var(--muted); }
+.tiles.t4 { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+
+/* Racional y audiencias */
+.rac { display: grid; grid-template-columns: 1.3fr 1fr 1fr; gap: 20px; align-items: stretch; }
+.rac .card.r { background: var(--ink); color: #fff; overflow: hidden; display: grid; grid-template-columns: 1fr auto; gap: 10px; align-items: end; }
+.rac .card.r h3 { color: var(--ye); font-size: 22px; font-style: italic; }
+.rac .card.r p { margin: 8px 0 0; font-weight: 600; font-size: 14.5px; line-height: 1.6; }
+.rac .card.r img { width: 150px; margin: -10px -14px -24px 0; }
+.segc { padding-top: 0; overflow: visible; }
+.segc .st { width: 78%; max-width: 280px; margin: -26px auto 6px; filter: drop-shadow(3px 4px 0 rgba(13, 51, 8, .25)); }
+.segc p { margin: 0 0 12px; font-weight: 700; font-size: 13.5px; line-height: 1.5; }
+.segc ul { list-style: none; margin: 0; padding: 12px 14px; border-radius: 16px; background: var(--bgc); display: grid; gap: 8px; }
+.segc li { display: grid; grid-template-columns: 18px 1fr; gap: 8px; font-size: 13px; font-weight: 700; line-height: 1.4; }
+.segc li svg { width: 17px; height: 17px; color: var(--c); margin-top: 1px; }
+.segc .res { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; margin-top: 12px; }
+.segc .res div { background: #fff; border: 2px solid var(--ink); border-radius: 12px; padding: 7px 8px; text-align: center; min-width: 0; }
+.segc .res small { display: block; font-size: 10px; font-weight: 800; text-transform: uppercase; color: var(--muted); }
+.segc .res b { font-size: 15px; font-weight: 900; }
+
+/* KPI vs avance */
+.kpis { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; }
+.kp { padding-top: 0; overflow: hidden; }
+.kp .hd { display: flex; align-items: center; gap: 10px; margin: 0 -20px 16px; padding: 14px 20px; background: var(--c); color: #fff; border-bottom: 3px solid var(--ink); }
+.kp .hd svg { width: 26px; height: 26px; }
+.kp .hd b { font-weight: 900; font-size: 18px; text-transform: uppercase; }
+.kp .hd span { margin-left: auto; font-weight: 800; font-size: 12px; background: rgba(0, 0, 0, .25); border-radius: 999px; padding: 4px 10px; }
+.kr { margin-bottom: 15px; }
+.kr .t { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; font-size: 12.5px; font-weight: 800; text-transform: uppercase; color: var(--muted); }
+.kr .t b { color: var(--ink); font-size: 15px; text-transform: none; }
+.kr .bar { position: relative; height: 16px; border-radius: 999px; background: var(--soft); border: 2px solid var(--ink); margin-top: 6px; overflow: hidden; }
+.kr .bar i { position: absolute; left: 0; top: 0; bottom: 0; border-radius: 999px; background: repeating-linear-gradient(45deg, var(--c), var(--c) 10px, color-mix(in srgb, var(--c) 78%, #fff) 10px, color-mix(in srgb, var(--c) 78%, #fff) 20px); width: 0; transition: width 1.2s cubic-bezier(.2, .8, .2, 1); }
+.kr .bar u { position: absolute; top: -2px; bottom: -2px; width: 3px; background: var(--ink); text-decoration: none; }
+.kr .ft { display: flex; justify-content: space-between; font-size: 11.5px; font-weight: 700; color: var(--muted); margin-top: 4px; }
+.kr .ft em { font-style: normal; font-weight: 900; color: var(--c); }
+.kp .note { margin: 4px 0 0; padding: 10px 12px; border-radius: 14px; background: var(--soft); font-size: 12.5px; font-weight: 700; line-height: 1.45; }
+.pace { display: flex; align-items: center; gap: 16px; margin-top: 20px; padding: 14px 18px; }
+.pace .lbl { font-weight: 900; text-transform: uppercase; font-size: 13px; white-space: nowrap; }
+.pace .days { display: grid; grid-template-columns: repeat(14, 1fr); gap: 5px; flex: 1; }
+.pace .days i { height: 22px; border-radius: 7px; border: 2px solid var(--ink); background: var(--soft); position: relative; }
+.pace .days i.on { background: var(--g1); }
+.pace .days i.cur { background: repeating-linear-gradient(45deg, var(--ye), var(--ye) 5px, #fff 5px, #fff 10px); }
+.pace .pct { font-weight: 900; font-size: 20px; white-space: nowrap; }
+
+/* Inversión */
+.inv { display: grid; grid-template-columns: 340px 1fr; gap: 20px; align-items: stretch; }
+.donut { display: grid; place-items: center; position: relative; }
+.donut svg { width: 100%; max-width: 270px; }
+.donut .c { position: absolute; inset: 0; display: grid; place-items: center; text-align: center; pointer-events: none; }
+.donut .c b { display: block; font-size: 25px; font-weight: 900; }
+.donut .c small { font-size: 11px; font-weight: 800; text-transform: uppercase; color: var(--muted); }
+.irow { display: grid; grid-template-columns: 150px 1fr 110px 110px; gap: 12px; align-items: center; padding: 12px 0; border-bottom: 2px dashed var(--line); }
+.irow:last-child { border-bottom: 0; }
+.irow.hd { font-size: 11px; font-weight: 800; text-transform: uppercase; color: var(--muted); padding-top: 0; }
+.irow .p { display: flex; align-items: center; gap: 8px; font-weight: 900; }
+.irow .p svg { width: 26px; height: 26px; flex: none; }
+.irow .bar { height: 18px; border-radius: 999px; background: var(--soft); border: 2px solid var(--ink); overflow: hidden; }
+.irow .bar i { display: block; height: 100%; background: var(--c); border-radius: 999px; width: 0; transition: width 1.2s cubic-bezier(.2, .8, .2, 1); }
+.irow b { font-weight: 900; text-align: right; }
+.irow.tot { background: var(--ye); border: 3px solid var(--ink); border-radius: 16px; padding: 12px 14px; margin-top: 8px; }
+.foot { margin: 12px 0 0; font-size: 12px; font-weight: 700; color: var(--muted); }
+
+/* Plataformas */
+.pban { display: flex; align-items: center; gap: 16px; padding: 18px 22px; border-radius: 24px; border: 3px solid var(--ink); box-shadow: var(--sh); color: #fff; background: var(--c); margin-bottom: 20px; position: relative; overflow: hidden; }
+.pban::after { content: ''; position: absolute; right: -40px; top: -60px; width: 240px; height: 240px; border-radius: 50%; border: 26px solid rgba(255, 255, 255, .14); box-shadow: 0 0 0 26px rgba(255, 255, 255, .07); }
+.pban svg.ic { width: 54px; height: 54px; flex: none; position: relative; z-index: 1; }
+.pban h2 { margin: 0; font-weight: 900; font-style: italic; text-transform: uppercase; font-size: clamp(24px, 3vw, 34px); position: relative; z-index: 1; }
+.pban p { margin: 2px 0 0; font-weight: 700; font-size: 13.5px; opacity: .95; position: relative; z-index: 1; }
+.pban img.m { height: 118px; width: auto; margin: -16px 0 -22px auto; position: relative; z-index: 1; }
+.segcmp { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+.sgc { border: 3px solid var(--ink); border-radius: 20px; overflow: hidden; background: #fff; }
+.sgc .top { display: flex; align-items: center; gap: 10px; padding: 8px 14px; background: color-mix(in srgb, var(--c) 16%, #fff); border-bottom: 3px solid var(--ink); }
+.sgc .top img { height: 54px; width: auto; margin: -4px 0; }
+.sgc .top b { font-weight: 900; font-size: 13px; text-transform: uppercase; color: var(--c); line-height: 1.3; }
+.sgc .top small { display: block; color: var(--muted); font-weight: 700; text-transform: none; font-size: 11.5px; }
+.sgc dl { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); margin: 0; }
+.sgc dl div { padding: 10px 12px; border-right: 2px dashed var(--line); border-bottom: 2px dashed var(--line); min-width: 0; }
+.sgc dl div:nth-child(3n) { border-right: 0; }
+.sgc dl div:nth-last-child(-n+3) { border-bottom: 0; }
+.sgc dt { font-size: 10.5px; font-weight: 800; text-transform: uppercase; color: var(--muted); }
+.sgc dd { margin: 3px 0 0; font-weight: 900; font-size: 17px; white-space: nowrap; }
+.seg { display: inline-flex; gap: 4px; background: var(--soft); border: 2px solid var(--ink); border-radius: 999px; padding: 3px; flex-wrap: wrap; }
+.seg button { font: inherit; font-weight: 800; font-size: 12px; border: 0; background: transparent; padding: 6px 12px; border-radius: 999px; cursor: pointer; color: var(--fg); }
+.seg button.on { background: var(--ink); color: #fff; }
+.chart { position: relative; height: 270px; }
+.chart svg { width: 100%; height: 100%; overflow: visible; }
+.chart text { font-family: Montserrat, Arial, sans-serif; font-size: 11px; font-weight: 700; fill: var(--muted); }
+.keys { display: flex; flex-wrap: wrap; gap: 6px 14px; margin: 10px 0 8px; font-size: 12px; font-weight: 800; }
+.keys span { display: inline-flex; align-items: center; gap: 6px; }
+.keys span::before { content: ''; width: 13px; height: 13px; border-radius: 4px; background: var(--k); border: 2px solid var(--ink); }
+.keys span.cur::before { background: repeating-linear-gradient(45deg, #9aa, #9aa 3px, #fff 3px, #fff 6px); }
+.tip { position: absolute; z-index: 20; pointer-events: none; background: var(--ink); color: #fff; border: 2px solid var(--ye); border-radius: 12px; padding: 8px 11px; font-size: 12px; font-weight: 600; line-height: 1.5; opacity: 0; transition: opacity .15s; max-width: 260px; white-space: nowrap; }
+.tip b { color: var(--ye); font-weight: 900; }
+.cres { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 250px)); justify-content: center; gap: 16px; }
+.cre { border: 3px solid var(--ink); border-radius: 20px; overflow: hidden; background: #fff; display: flex; flex-direction: column; }
+.cre .th { position: relative; background: #0e2a52; aspect-ratio: 4 / 5; overflow: hidden; }
+.cre .th img { width: 100%; height: 100%; object-fit: contain; background: #0e2a52; }
+.cre .th .fmt { position: absolute; left: 10px; top: 10px; background: var(--ye); color: var(--ink); border: 2px solid var(--ink); border-radius: 999px; font-weight: 900; font-size: 11px; padding: 3px 9px; }
+.cre .th .rd { position: absolute; right: 10px; top: 10px; display: flex; gap: 4px; }
+.cre .th .rd span { background: var(--c); color: #fff; border: 2px solid var(--ink); border-radius: 999px; font-weight: 900; font-size: 10.5px; padding: 3px 8px; }
+.cre .bd { padding: 12px 14px; display: grid; gap: 6px; }
+.cre .nm { font-weight: 900; font-size: 13px; word-break: break-word; }
+.cre .bd div { display: flex; justify-content: space-between; gap: 8px; font-size: 12.5px; font-weight: 600; color: var(--muted); }
+.cre .bd div b { color: var(--ink); font-weight: 900; }
+.aud { display: grid; grid-template-columns: 1.1fr 1fr 1fr; gap: 22px; }
+.aud h4 { margin: 0 0 10px; font-size: 12.5px; font-weight: 900; text-transform: uppercase; }
+.gs { margin-bottom: 12px; }
+.gs .lb { display: flex; justify-content: space-between; font-size: 12px; font-weight: 800; margin-bottom: 5px; }
+.gbar { display: flex; height: 22px; border-radius: 999px; overflow: hidden; border: 2px solid var(--ink); }
+.gbar i { display: grid; place-items: center; color: #fff; font-style: normal; font-weight: 900; font-size: 11px; }
+.hb { display: grid; grid-template-columns: 82px 1fr 44px; gap: 8px; align-items: center; margin-bottom: 7px; font-size: 12.5px; font-weight: 700; }
+.hb > div { height: 14px; border-radius: 999px; background: var(--soft); overflow: hidden; }
+.hb > div i { display: block; height: 100%; border-radius: 999px; background: var(--c); }
+.hb b { text-align: right; font-weight: 900; }
+.hb span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+
+/* TikTok */
+.ttv { display: grid; grid-template-columns: 300px 1fr; gap: 20px; align-items: stretch; }
+.ttcard { background: var(--tt); color: #fff; border-radius: 24px; border: 3px solid var(--ink); box-shadow: var(--sh); overflow: hidden; display: flex; flex-direction: column; }
+.ttcard .scr { position: relative; flex: 1; min-height: 300px; background: url(img/bg_rayos.webp) center / cover; display: grid; place-items: end center; }
+.ttcard .scr img { width: 92%; }
+.ttcard .scr .pl { position: absolute; inset: 0; display: grid; place-items: center; }
+.ttcard .scr .pl span { width: 64px; height: 64px; border-radius: 50%; background: rgba(0, 0, 0, .55); display: grid; place-items: center; border: 3px solid #fff; }
+.ttcard .scr .side { position: absolute; right: 10px; bottom: 16px; display: grid; gap: 12px; text-align: center; font-weight: 900; font-size: 12px; text-shadow: 1px 1px 0 #000; }
+.ttcard .scr .side svg { width: 28px; height: 28px; margin: 0 auto 2px; }
+.ttcard .bd { padding: 12px 16px; }
+.ttcard .bd b { display: block; font-weight: 900; }
+.ttcard .bd small { color: #bbb; font-weight: 600; font-size: 12px; }
+
+/* Hallazgos */
+.finds { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; }
+.find { background: #fff; border: 3px solid var(--ink); border-radius: 22px; box-shadow: 5px 5px 0 var(--ink); padding: 16px 16px 14px; display: flex; flex-direction: column; gap: 8px; position: relative; }
+.find .tg { align-self: flex-start; background: var(--c); color: #fff; border: 2px solid var(--ink); border-radius: 999px; padding: 4px 11px; font-weight: 900; font-size: 11.5px; text-transform: uppercase; transform: rotate(-2deg); }
+.find p { margin: 0; font-size: 13.5px; font-weight: 600; line-height: 1.55; }
+.find .op { margin-top: auto; padding: 10px 12px; border-radius: 14px; background: var(--soft); font-size: 12.8px; }
+.find .op b { color: var(--g3); }
+
+/* Tabla */
+.tbl { width: 100%; border-collapse: separate; border-spacing: 0; font-size: 13px; }
+.tbl th { text-align: right; font-size: 11px; font-weight: 800; text-transform: uppercase; color: var(--muted); padding: 8px 10px; border-bottom: 3px solid var(--ink); white-space: nowrap; }
+.tbl th:first-child, .tbl td:first-child { text-align: left; }
+.tbl td { text-align: right; padding: 9px 10px; border-bottom: 2px dashed var(--line); font-weight: 700; white-space: nowrap; }
+.tbl tr.cur td { color: var(--muted); font-style: italic; }
+.tscroll { overflow-x: auto; }
+
+/* Cierre */
+.close { margin-top: 50px; background: url(img/bg_splash.webp) center / cover; border-top: 6px solid var(--ink); position: relative; overflow: hidden; }
+.close .wrap { display: grid; grid-template-columns: 1fr auto; align-items: center; gap: 20px; padding-top: 40px; padding-bottom: 0; min-height: 360px; }
+.close .box { background: #fff; border: 4px solid var(--ink); border-radius: 26px; box-shadow: 8px 8px 0 var(--ink); padding: 24px 28px; max-width: 560px; margin-bottom: 40px; }
+.close .box img { width: 230px; margin-bottom: 10px; }
+.close .box b { display: block; font-weight: 900; font-style: italic; font-size: clamp(22px, 3vw, 32px); text-transform: uppercase; line-height: 1.05; }
+.close .box p { margin: 10px 0 0; font-weight: 700; font-size: 14px; color: var(--muted); line-height: 1.5; }
+.close .duo { width: min(460px, 42vw); align-self: end; animation: bob 4s ease-in-out infinite; }
+.conf { background: var(--ink); color: #e9ffd2; }
+.conf .wrap { display: flex; align-items: center; gap: 12px; padding-top: 16px; padding-bottom: 18px; font-size: 12.5px; font-weight: 600; }
+.conf svg { width: 22px; height: 22px; color: var(--ye); flex: none; }
+.conf b { color: #fff; }
+.spark { position: absolute; color: var(--ye); animation: tw 2.4s ease-in-out infinite; }
+@keyframes tw { 50% { transform: scale(.75) rotate(12deg); opacity: .6; } }
+
+@media (max-width: 1100px) {
+  .tiles { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .rac { grid-template-columns: 1fr 1fr; } .rac .card.r { grid-column: 1 / -1; }
+  .kpis { grid-template-columns: 1fr 1fr; } .kpis .kp:last-child { grid-column: 1 / -1; }
+  .aud { grid-template-columns: 1fr 1fr; } .aud > div:first-child { grid-column: 1 / -1; }
+  .finds { grid-template-columns: 1fr 1fr; }
+  .inv { grid-template-columns: 1fr; }
+}
+@media (max-width: 760px) {
+  .wrap { padding: 0 16px; }
+  .hero .wrap { grid-template-columns: 1fr; min-height: 0; gap: 0; padding-bottom: 0; }
+  .hero-art { min-height: 300px; }
+  .bubble::after { display: none; }
+  .tiles, .tiles.t4 { grid-template-columns: 1fr 1fr; }
+  .rac, .kpis, .g2, .g3, .segcmp, .aud, .finds, .ttv { grid-template-columns: 1fr; }
+  .kpis .kp:last-child, .rac .card.r, .aud > div:first-child { grid-column: auto; }
+  .rac .card.r { grid-template-columns: 1fr; } .rac .card.r img { display: none; }
+  .segc { margin-top: 26px; }
+  .pace { flex-wrap: wrap; } .pace .days { flex-basis: 100%; order: 3; gap: 3px; }
+  .irow { grid-template-columns: 1fr 84px 84px; row-gap: 8px; } .irow.tot { padding: 12px 10px; } .irow b { font-size: 13.5px; } .irow.tot { grid-template-columns: 1fr 84px 84px; } .irow .bar { grid-column: 1 / -1; order: 3; } .irow.hd span:nth-child(2) { display: none; } .irow.tot span:nth-child(2) { display: none; }
+  .segc .res { grid-template-columns: 1fr; gap: 6px; } .segc .res div { display: flex; justify-content: space-between; align-items: center; text-align: left; }
+  .pban img.m { display: none; }
+  .sgc dl { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .sgc dl div:nth-child(3n) { border-right: 2px dashed var(--line); } .sgc dl div:nth-child(2n) { border-right: 0; }
+  .sgc dl div:nth-last-child(-n+3) { border-bottom: 2px dashed var(--line); } .sgc dl div:last-child { grid-column: 1 / -1; border-bottom: 0; }
+  .close .wrap { grid-template-columns: 1fr; } .close .duo { width: 80%; margin: 0 auto; }
+  .chart { height: 240px; }
+  .nav .brand img { height: 28px; }
+}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-fb" viewBox="0 0 24 24"><circle cx="12" cy="12" r="12" fill="#1877f2"/><path fill="#fff" d="M13.4 19.5v-6.1h2.1l.3-2.4h-2.4V9.5c0-.7.2-1.2 1.2-1.2h1.3V6.2c-.2 0-1-.1-1.9-.1-1.9 0-3.2 1.2-3.2 3.3V11H8.7v2.4h2.1v6.1h2.6z"/></symbol>
+  <symbol id="i-ig" viewBox="0 0 24 24"><defs><radialGradient id="igg" cx="30%" cy="107%" r="150%"><stop offset="0" stop-color="#fdf497"/><stop offset=".05" stop-color="#fdf497"/><stop offset=".45" stop-color="#fd5949"/><stop offset=".6" stop-color="#d6249f"/><stop offset=".9" stop-color="#285AEB"/></radialGradient></defs><rect width="24" height="24" rx="6" fill="url(#igg)"/><rect x="5.5" y="5.5" width="13" height="13" rx="4" fill="none" stroke="#fff" stroke-width="1.8"/><circle cx="12" cy="12" r="3.1" fill="none" stroke="#fff" stroke-width="1.8"/><circle cx="16.1" cy="7.9" r="1" fill="#fff"/></symbol>
+  <symbol id="i-tt" viewBox="0 0 24 24"><rect width="24" height="24" rx="6" fill="#111"/><path fill="#25f4ee" d="M10.2 10.6v-.8a5 5 0 0 0-.7 0 4.6 4.6 0 0 0-2.6 8.4 4.6 4.6 0 0 1 3.3-7.6z"/><path fill="#25f4ee" d="M10.3 17.6a2.1 2.1 0 0 0 2.1-2V5.5h1.8a3.4 3.4 0 0 1-.1-.7h-2.5v10.1a2.1 2.1 0 0 1-3 1.8 2.1 2.1 0 0 0 1.7.9zm7.1-8.7v-.8a3.4 3.4 0 0 1-1.9-.6 3.5 3.5 0 0 0 1.9 1.4z"/><path fill="#fe2c55" d="M15.5 7.5a3.4 3.4 0 0 1-.9-2.3h-.6a3.5 3.5 0 0 0 1.5 2.3zM9.5 12.4a2.1 2.1 0 0 0-1 4 2.1 2.1 0 0 1 2.4-3.3v-2.5a4.6 4.6 0 0 0-.7-.1h-.1v1.9a2.1 2.1 0 0 0-.6 0zm7.9-3.5v1.9a5.9 5.9 0 0 1-3.5-1.1v5a4.6 4.6 0 0 1-7.2 3.8 4.6 4.6 0 0 0 7.9-3.2V10a5.9 5.9 0 0 0 3.5 1.1V8.6a3.5 3.5 0 0 1-.7 0z"/><path fill="#fff" d="M13.9 15.3v-5a5.9 5.9 0 0 0 3.5 1.1V9.5a3.5 3.5 0 0 1-1.9-1.1 3.5 3.5 0 0 1-1.5-2.3h-1.8v10.1a2.1 2.1 0 0 1-3.8 1.2 2.1 2.1 0 0 1 1-4 2.1 2.1 0 0 1 .6.1v-1.9a4.6 4.6 0 0 0-3.3 7.8 4.6 4.6 0 0 0 7.2-3.8z"/></symbol>
+  <symbol id="i-user" viewBox="0 0 24 24"><path fill="currentColor" d="M12 12a4.5 4.5 0 1 0 0-9 4.5 4.5 0 0 0 0 9zm0 2c-4.4 0-8 2.5-8 5.5V22h16v-2.5c0-3-3.6-5.5-8-5.5z"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></symbol>
+  <symbol id="i-tgt" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.2" fill="currentColor"/></g></symbol>
+  <symbol id="i-bot" viewBox="0 0 24 24"><path fill="currentColor" d="M10 2h4v2l1 2v1.5c1.2.8 2 2.2 2 3.7V20a2 2 0 0 1-2 2H9a2 2 0 0 1-2-2v-8.8c0-1.5.8-2.9 2-3.7V6l1-2V2zm-1 11v5h6v-5H9z"/></symbol>
+  <symbol id="i-eye" viewBox="0 0 24 24"><path fill="currentColor" d="M12 5C6.5 5 2.7 9.4 1.5 12c1.2 2.6 5 7 10.5 7s9.3-4.4 10.5-7C21.3 9.4 17.5 5 12 5zm0 11a4 4 0 1 1 0-8 4 4 0 0 1 0 8z"/></symbol>
+  <symbol id="i-play" viewBox="0 0 24 24"><path fill="currentColor" d="M8 5v14l11-7z"/></symbol>
+  <symbol id="i-heart" viewBox="0 0 24 24"><path fill="currentColor" d="M12 21s-7.5-4.6-9.6-9.4C.9 7.9 3.3 4 7 4c2 0 3.5 1.1 5 2.8C13.5 5.1 15 4 17 4c3.7 0 6.1 3.9 4.6 7.6C19.5 16.4 12 21 12 21z"/></symbol>
+  <symbol id="i-lock" viewBox="0 0 24 24"><path fill="currentColor" d="M17 9V7A5 5 0 0 0 7 7v2H5v13h14V9h-2zM9 7a3 3 0 0 1 6 0v2H9V7zm4 9.7V19h-2v-2.3a2 2 0 1 1 2 0z"/></symbol>
+  <symbol id="i-star" viewBox="0 0 24 24"><path fill="currentColor" d="M12 0l2.6 8.4L23 12l-8.4 2.6L12 24l-2.6-8.4L1 12l8.4-2.6z"/></symbol>
+</svg>
+
+<nav class="nav" aria-label="Secciones">
+  <div class="wrap">
+    <a class="brand" href="#inicio" aria-label="Inicio"><img src="img/logo_dfrutta.webp" alt="DFrutta"></a>
+    <div class="links" id="links">
+      <a href="#resumen" data-t="resumen">Resumen</a>
+      <a href="#racional" data-t="racional">Racional y audiencias</a>
+      <a href="#kpis" data-t="kpis">KPIs vs avance</a>
+      <a href="#inversion" data-t="inversion">Inversión</a>
+      <a href="#facebook" data-t="facebook">Facebook</a>
+      <a href="#instagram" data-t="instagram">Instagram</a>
+      <a href="#tiktok" data-t="tiktok">TikTok</a>
+      <a href="#diario" data-t="diario">Entrega diaria</a>
+      <a href="#hallazgos" data-t="hallazgos">Hallazgos</a>
+    </div>
+  </div>
+</nav>
+
+<header class="hero" id="inicio">
+  <div class="wrap">
+    <div>
+      <span class="um"><img src="img/logo_cccp_um.png" alt="CCCP UM Nicaragua"></span>
+      <img class="logo" src="img/logo_dfrutta.webp" alt="DFrutta">
+      <div class="bubble"><b>Boost de</b><b>Temporada</b></div>
+      <p class="sub">Reporte de pauta digital · Nicaragua</p>
+      <div class="chips" id="chips"></div>
+    </div>
+    <div class="hero-art" aria-hidden="true">
+      <svg class="spark" style="right:4%;top:10%;width:34px" viewBox="0 0 24 24"><use href="#i-star"/></svg>
+      <svg class="spark" style="right:62%;top:22%;width:22px;animation-delay:.8s" viewBox="0 0 24 24"><use href="#i-star"/></svg>
+      <svg class="spark" style="right:30%;top:2%;width:26px;animation-delay:1.4s" viewBox="0 0 24 24"><use href="#i-star"/></svg>
+      <img class="duo" src="img/duo.webp" alt="">
+      <img class="bot" src="img/botellas.webp" alt="">
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="sec" id="resumen"><div class="wrap">
+    <div class="sh"><span class="n">1</span><h2>Resumen</h2><p id="lead" class="jx"></p></div>
+    <div class="tiles" id="tiles"></div>
+  </div></section>
+
+  <section class="sec" id="racional"><div class="wrap">
+    <div class="sh"><span class="n">2</span><h2>Racional y audiencias</h2><p>Objetivo de la campaña y los dos segmentos que se pautan en Facebook e Instagram, con sus resultados hasta hoy.</p></div>
+    <div class="rac">
+      <div class="card r"><div><h3>Racional</h3><p class="jx">Amplificar la visibilidad del contenido de temporada de DFrutta mediante un boost estratégico al video, maximizando su alcance y reproducciones para mantener a la marca presente en los momentos de consumo, celebración y disfrute durante la temporada festiva.</p></div><img src="img/panda.webp" alt=""></div>
+      <div class="card segc" style="--c:var(--s1);--bgc:#ffe1e1"><img class="st" src="img/seg1.webp" alt="Segmento 1"><p class="jx">Jóvenes y adultos que buscan bebidas refrescantes para acompañar sus actividades cotidianas.</p>
+        <ul><li><svg><use href="#i-user"/></svg>Edades: 18 a 25 años</li><li><svg><use href="#i-tgt"/></svg>Intereses: reuniones con amigos, salidas y momentos de descanso</li><li><svg><use href="#i-bot"/></svg>SKU: 350 ml (lata y botella)</li></ul>
+        <div class="res" id="res-S1"></div></div>
+      <div class="card segc" style="--c:var(--s2);--bgc:#ffe2bf"><img class="st" src="img/seg2.webp" alt="Segmento 2"><p class="jx">Padres y adultos que buscan bebidas para acompañar comidas y reuniones familiares.</p>
+        <ul><li><svg><use href="#i-user"/></svg>Edades: 26 a 50 años</li><li><svg><use href="#i-tgt"/></svg>Intereses: rendimiento, practicidad y formatos para compartir</li><li><svg><use href="#i-bot"/></svg>SKU: lata 350 ml y 3 litros</li></ul>
+        <div class="res" id="res-S2"></div></div>
+    </div>
+  </div></section>
+
+  <section class="sec" id="kpis"><div class="wrap">
+    <div class="sh"><span class="n">3</span><h2>KPIs vs avance</h2><p>Avance de cada plataforma frente a las metas del plan para todo el periodo (21 dic – 3 ene).</p></div>
+    <div class="kpis" id="kpiCards"></div>
+    <div class="card pace" id="pace"></div>
+  </div></section>
+
+  <section class="sec" id="inversion"><div class="wrap">
+    <div class="sh"><span class="n">4</span><h2>Inversión</h2><p>Distribución del presupuesto del plan y consumo registrado en cada plataforma.</p></div>
+    <div class="inv">
+      <div class="card"><h3>Plan por canal</h3><p class="hint">Un tercio del presupuesto para cada plataforma.</p><div class="donut" id="donut"></div></div>
+      <div class="card"><h3>Consumo por plataforma</h3><p class="hint">Inversión registrada en cada plataforma frente al presupuesto asignado.</p><div id="invRows"></div><p class="foot">El presupuesto del plan incluye la comisión de agencia; el consumo es lo invertido directamente en cada plataforma.</p></div>
+    </div>
+  </div></section>
+
+  <section class="sec" id="facebook"><div class="wrap"><div id="p-fb"></div></div></section>
+  <section class="sec" id="instagram"><div class="wrap"><div id="p-ig"></div></div></section>
+
+  <section class="sec" id="tiktok"><div class="wrap">
+    <div class="pban" style="--c:#111"><svg class="ic"><use href="#i-tt"/></svg><div><h2>TikTok</h2><p>Video de temporada · Objetivo: views y seguidores</p></div><img class="m" src="img/alien.webp" alt=""></div>
+    <div class="tiles t4" id="ttTiles" style="margin-bottom:20px"></div>
+    <div class="ttv">
+      <div class="ttcard"><div class="scr"><img src="img/duo.webp" alt="Panda y alien de DFrutta"><div class="pl"><span><svg width="30" height="30"><use href="#i-play"/></svg></span></div><div class="side" id="ttSide"></div></div><div class="bd"><b>Video de temporada</b><small id="ttVid"></small></div></div>
+      <div class="grid g2">
+        <div class="card" style="--c:var(--tt-r)"><h3>Edad</h3><p class="hint">Distribución del alcance en TikTok.</p><div id="ttEdad"></div></div>
+        <div class="card" style="--c:#0fb5b0"><h3>Región</h3><p class="hint">Distribución del alcance por departamento.</p><div id="ttReg"></div></div>
+      </div>
+    </div>
+  </div></section>
+
+  <section class="sec" id="diario"><div class="wrap">
+    <div class="sh"><span class="n">5</span><h2>Entrega diaria</h2><p>Resultados por día, plataforma y segmento. El día en curso se marca con barras rayadas.</p></div>
+    <div class="card">
+      <div style="display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;align-items:center"><h3>Por día</h3><div class="seg" id="segDia"></div></div>
+      <div class="keys" id="keysDia"></div>
+      <div class="chart" id="chDia"></div>
+    </div>
+    <div class="card" style="margin-top:20px"><h3>Detalle diario</h3><p class="hint">Facebook e Instagram por segmento; TikTok por día. El alcance diario no se suma entre días ni segmentos.</p><div class="tscroll"><table class="tbl" id="tblDia"></table></div></div>
+  </div></section>
+
+  <section class="sec" id="hallazgos"><div class="wrap">
+    <div class="sh"><span class="n">6</span><h2>Hallazgos estratégicos</h2><p>Lectura de los primeros días de pauta y oportunidades para el resto de la temporada.</p></div>
+    <div class="finds" id="finds"></div>
+  </div></section>
+</main>
+
+<footer>
+  <div class="close">
+    <div class="wrap">
+      <div class="box"><img src="img/logo_dfrutta.webp" alt="DFrutta"><b>Boost de Temporada</b><p id="closeTxt"></p></div>
+      <img class="duo" src="img/duo.webp" alt="">
+    </div>
+  </div>
+  <div class="conf"><div class="wrap"><svg><use href="#i-lock"/></svg><span><b>Información confidencial.</b> Elaborado por CCCP UM Nicaragua para DFrutta. Prohibida su distribución sin autorización.</span></div></div>
+</footer>
+
+<script src="datos.js?v=202612221930"></script>
+<script>
+(() => {
+  const D = window.DF;
+  const PLAN = { fb: { alcance: 754972, impresiones: 1893801, cpm: 0.18, frec: 2, ppto: 362 }, ig: { alcance: 379921, impresiones: 739665, cpm: 0.45, frec: 2, ppto: 362 }, tt: { views: 30630, seguidores: 1000, ppto: 362 } };
+  const INI = '2026-12-21', FIN = '2027-01-03', DIAS = 14;
+  const MES = ['ene', 'feb', 'mar', 'abr', 'may', 'jun', 'jul', 'ago', 'sep', 'oct', 'nov', 'dic'];
+  const nf = (d) => new Intl.NumberFormat('en-US', { maximumFractionDigits: d, minimumFractionDigits: d });
+  const F = { int: (v) => nf(0).format(v), d2: (v) => nf(2).format(v), usd: (v) => '$' + nf(2).format(v), usd4: (v) => '$' + nf(4).format(v), pct: (v) => nf(0).format(v * 100) + '%', pct1: (v) => nf(1).format(v * 100) + '%',
+    M: (v) => v >= 1e6 ? nf(2).format(v / 1e6) + ' M' : v >= 1e3 ? nf(1).format(v / 1e3) + ' mil' : nf(0).format(v), fecha: (s) => { const [, m, d] = s.split('-').map(Number); return d + ' ' + MES[m - 1]; } };
+  const sum = (a, k) => a.reduce((s, r) => s + (+r[k] || 0), 0);
+  const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+  const hoy = new Date(Date.now() - 6 * 3600e3).toISOString().slice(0, 10);
+  const enCurso = (f) => f >= hoy;
+  const ult = D.actualizado, ultCurso = enCurso(ult);
+  const SEGN = { S1: 'Segmento 1', S2: 'Segmento 2' }, SEGD = { S1: 'Jóvenes de 18 a 25 años', S2: 'Familias de 26 a 50 años' }, SEGC = { S1: 'var(--s1)', S2: 'var(--s2)' }, SEGI = { S1: 'img/seg1.webp', S2: 'img/seg2.webp' };
+  const PN = { fb: 'Facebook', ig: 'Instagram', tt: 'TikTok' }, PC = { fb: 'var(--fb)', ig: 'var(--ig)', tt: 'var(--tt)' };
+  const icon = (id, cls = '') => `<svg class="${cls}" aria-hidden="true"><use href="#i-${id}"/></svg>`;
+  const tipFor = (box) => { let t = box.querySelector(':scope > .tip'); if (!t) { t = document.createElement('div'); t.className = 'tip'; box.append(t); } return {
+    show(ev, lines) { t.innerHTML = '<b>' + esc(lines[0]) + '</b>' + lines.slice(1).map((l) => '<div>' + esc(l) + '</div>').join(''); const r = box.getBoundingClientRect(); t.style.opacity = 1; let x = ev.clientX - r.left + 14; const w = t.offsetWidth; if (x + w > r.width) x = Math.max(0, ev.clientX - r.left - w - 14); t.style.left = x + 'px'; t.style.top = Math.max(0, ev.clientY - r.top - 10) + 'px'; },
+    hide() { t.style.opacity = 0; } }; };
+
+  // Totales por plataforma y segmento
+  const P = {};
+  ['fb', 'ig'].forEach((k) => { const p = D[k], d = p.diario;
+    const T = { imp: sum(d, 'impresiones'), inter: sum(d, 'interacciones'), rep: sum(d, 'reproducciones'), thru: sum(d, 'thruplay'), costo: sum(d, 'costo') };
+    T.tasa = T.inter / T.imp; T.repTasa = T.rep / T.imp; T.cpmR = T.costo / T.imp * 1000;
+    const S = {}; ['S1', 'S2'].forEach((s) => { const r = d.filter((x) => x.seg === s); const o = { imp: sum(r, 'impresiones'), inter: sum(r, 'interacciones'), rep: sum(r, 'reproducciones'), thru: sum(r, 'thruplay'), costo: sum(r, 'costo'), alcance: sum(p.genero.filter((g) => g.conjunto === s), 'v') };
+      o.tasa = o.inter / o.imp; o.cpm = o.costo / o.imp * 1000; o.frec = o.imp / o.alcance; o.repTasa = o.rep / o.imp; S[s] = o; });
+    P[k] = { ...p, T, S }; });
+  const TT = D.tiktok, TTT = { views: sum(TT.diario, 'views'), perfil: sum(TT.diario, 'perfil'), seg: sum(TT.diario, 'seguidores'), costo: sum(TT.diario, 'costo'), likes: sum(TT.videos, 'likes') };
+  TTT.cpv = TTT.costo / TTT.views;
+  const fechas = [...new Set([...P.fb.diario, ...P.ig.diario].map((r) => r.fecha).concat(TT.diario.map((r) => r.fecha)))].sort();
+  const diasT = Math.round((new Date(ult) - new Date(INI)) / 864e5) + 1;
+  const consumo = P.fb.T.costo + P.ig.T.costo + TTT.costo;
+
+  // Portada y resumen
+  document.getElementById('chips').innerHTML = `<span class="chip">Del 21 dic al 3 ene</span><span class="chip w">Facebook · Instagram · TikTok</span><span class="chip w">${ultCurso ? '<i class="dot"></i>' : ''}Datos al ${F.fecha(ult)}${ultCurso ? ' (en curso)' : ''}</span>`;
+  document.getElementById('lead').textContent = `En sus primeros ${diasT === 1 ? 'día' : diasT + ' días'} de pauta, el Boost de Temporada suma ${F.int(P.fb.T.imp + P.ig.T.imp)} impresiones en Facebook e Instagram, ${F.int(P.fb.T.rep + P.ig.T.rep)} reproducciones del video en Meta y ${F.int(TTT.views)} views en TikTok, con un consumo de ${F.usd(consumo)}.`;
+  document.getElementById('tiles').innerHTML = [
+    ['fb', 'Alcance Facebook', F.int(P.fb.alcance), 'Frecuencia ' + F.d2(P.fb.frecuencia), 'var(--fb)'],
+    ['ig', 'Alcance Instagram', F.int(P.ig.alcance), 'Frecuencia ' + F.d2(P.ig.frecuencia), 'var(--ig)'],
+    ['eye', 'Impresiones Meta', F.int(P.fb.T.imp + P.ig.T.imp), 'Facebook e Instagram', 'var(--g1)'],
+    ['play', 'Reproducciones Meta', F.int(P.fb.T.rep + P.ig.T.rep), F.pct((P.fb.T.rep + P.ig.T.rep) / (P.fb.T.imp + P.ig.T.imp)) + ' de las impresiones', 'var(--or)'],
+    ['tt', 'Views TikTok', F.int(TTT.views), F.int(TTT.seg) + ' nuevos seguidores', 'var(--tt-r)'],
+    ['bot', 'Consumo', F.usd(consumo), 'Tres plataformas', 'var(--ye)']
+  ].map(([ic, a, b, c, col]) => `<div class="tile" style="--c:${col}"><small>${icon(ic)}${a}</small><b class="num">${b}</b><span>${c}</span></div>`).join('');
+  ['S1', 'S2'].forEach((s) => { const imp = P.fb.S[s].imp + P.ig.S[s].imp, inter = P.fb.S[s].inter + P.ig.S[s].inter, rep = P.fb.S[s].rep + P.ig.S[s].rep;
+    document.getElementById('res-' + s).innerHTML = [['Impresiones', F.M(imp)], ['Reproducciones', F.M(rep)], ['Interacción', F.pct1(inter / imp)]].map(([a, b]) => `<div><small>${a}</small><b class="num">${b}</b></div>`).join(''); });
+
+  // KPIs vs avance
+  const kr = (lbl, val, meta, col, fmt = F.int, extra = '') => { const p = val / meta; return `<div class="kr" style="--c:${col}"><div class="t"><span>${lbl}</span><b class="num">${fmt(val)}</b></div><div class="bar"><i data-w="${Math.min(100, p * 100)}"></i><u style="left:${Math.min(100, diasT / DIAS * 100)}%" title="Avance del periodo"></u></div><div class="ft"><span>Meta: ${fmt(meta)}</span><em>${F.pct1(p)}</em></div>${extra}</div>`; };
+  const kpiMeta = (k) => { const p = P[k], pl = PLAN[k], dif = 1 - p.cpm / pl.cpm;
+    return `<div class="card kp" style="--c:${PC[k]}"><div class="hd">${icon(k)}<b>${PN[k]}</b><span>${F.usd(pl.ppto)} plan</span></div>
+      ${kr('Alcance', p.alcance, pl.alcance, PC[k])}${kr('Impresiones', p.T.imp, pl.impresiones, PC[k])}
+      <div class="kr" style="--c:${PC[k]}"><div class="t"><span>CPM</span><b class="num">${F.usd(p.cpm)}</b></div><div class="ft"><span>Plan: ${F.usd(pl.cpm)}</span><em>${dif > .005 ? F.pct(dif) + ' por debajo del plan' : 'En línea con el plan'}</em></div></div>
+      <p class="note">Frecuencia de <b>${F.d2(p.frecuencia)}</b> frente a la meta de +2: se construye día a día conforme avanza la temporada.</p></div>`; };
+  document.getElementById('kpiCards').innerHTML = kpiMeta('fb') + kpiMeta('ig') + `<div class="card kp" style="--c:#111"><div class="hd">${icon('tt')}<b>TikTok</b><span>${F.usd(PLAN.tt.ppto)} plan</span></div>
+    ${kr('Views', TTT.views, PLAN.tt.views, 'var(--tt-r)')}${kr('Seguidores', TTT.seg, PLAN.tt.seguidores, '#0fb5b0')}
+    <div class="kr" style="--c:var(--tt-r)"><div class="t"><span>Costo por view</span><b class="num">${F.usd4(TTT.cpv)}</b></div><div class="ft"><span>${F.int(TTT.perfil)} visitas al perfil</span><em>${F.int(TTT.likes)} me gusta</em></div></div>
+    <p class="note">Datos de TikTok al ${F.fecha(TT.diario[TT.diario.length - 1].fecha)}.</p></div>`;
+  document.getElementById('pace').innerHTML = `<span class="lbl">Avance del periodo</span><div class="days">${Array.from({ length: DIAS }, (_, i) => { const f = new Date(new Date(INI + 'T12:00:00').getTime() + i * 864e5).toISOString().slice(0, 10); return `<i class="${f < ult || (f === ult && !ultCurso) ? 'on' : f === ult ? 'cur' : ''}" title="${F.fecha(f)}"></i>`; }).join('')}</div><span class="pct">Día ${diasT} de ${DIAS}</span>`;
+
+  // Inversión
+  { const R = 92, C = 2 * Math.PI * R, cols = ['var(--pk)', 'var(--pu)', 'var(--or)']; let off = 0;
+    const arcs = ['fb', 'ig', 'tt'].map((k, i) => { const fr = 1 / 3, s = `<circle cx="120" cy="120" r="${R}" fill="none" stroke="${cols[i]}" stroke-width="44" stroke-dasharray="${fr * C - 3} ${C}" stroke-dashoffset="${-off}" transform="rotate(-90 120 120)"></circle>`; off += fr * C; return s; }).join('');
+    document.getElementById('donut').innerHTML = `<svg viewBox="0 0 240 240" role="img" aria-label="Distribución del presupuesto: un tercio por plataforma"><circle cx="120" cy="120" r="${R}" fill="none" stroke="var(--ink)" stroke-width="50"></circle>${arcs}</svg><div class="c"><div><small>Presupuesto total</small><b>${F.usd(PLAN.fb.ppto * 3)}</b><small>33.3% por canal</small></div></div>`;
+    const rows = [['fb', P.fb.T.costo], ['ig', P.ig.T.costo], ['tt', TTT.costo]];
+    document.getElementById('invRows').innerHTML = `<div class="irow hd"><span>Plataforma</span><span>Consumo sobre lo asignado</span><span style="text-align:right">Consumo</span><span style="text-align:right">Plan</span></div>`
+      + rows.map(([k, v], i) => `<div class="irow" style="--c:${['var(--pk)', 'var(--pu)', 'var(--or)'][i]}"><span class="p">${icon(k)}${PN[k]}</span><div class="bar"><i data-w="${v / PLAN[k].ppto * 100}"></i></div><b class="num">${F.usd(v)}</b><b class="num">${F.usd(PLAN[k].ppto)}</b></div>`).join('')
+      + `<div class="irow tot"><span class="p">Total</span><span></span><b class="num">${F.usd(consumo)}</b><b class="num">${F.usd(PLAN.fb.ppto * 3)}</b></div>`; }
+
+  // Secciones de Facebook e Instagram
+  const META = { fb: { d: 'Video de temporada · Alcance · Advantage+', m: 'img/panda.webp' }, ig: { d: 'Video de temporada · Alcance · Advantage+', m: 'img/duo.webp' } };
+  const FMT = (img) => img === '958293898' ? '9:16' : '1:1';
+  const platSec = (k) => { const p = P[k], col = PC[k];
+    const cre = {}; p.creativos.forEach((c) => { const key = c.img; (cre[key] = cre[key] || { img: c.img, anuncio: c.anuncio, segs: new Set(), imp: 0, inter: 0, dias: new Set() }); const o = cre[key]; o.segs.add(c.seg); o.imp += c.impresiones; o.inter += c.interacciones; o.dias.add(c.fecha); });
+    const ctot = sum(Object.values(cre), 'imp');
+    const gen = (s) => { const g = p.genero.filter((x) => x.conjunto === s && x.seg !== 'Desconocido'), t = sum(g, 'v'); return { m: sum(g.filter((x) => x.seg === 'Mujer'), 'v') / t, h: sum(g.filter((x) => x.seg === 'Hombre'), 'v') / t }; };
+    const et = sum(p.edad, 'v'), emx = Math.max(...p.edad.map((e) => e.v)), rt = sum(p.region, 'v'), rg = p.region.slice(0, 6), rmx = rg[0].v;
+    return `<div class="pban" style="--c:${col}">${icon(k, 'ic')}<div><h2>${PN[k]}</h2><p>${META[k].d}</p></div><img class="m" src="${META[k].m}" alt=""></div>
+      <div class="tiles" style="margin-bottom:20px">${[['Alcance', F.int(p.alcance), 'Frecuencia ' + F.d2(p.frecuencia)], ['Impresiones', F.int(p.T.imp), 'CPM ' + F.usd(p.cpm)], ['Reproducciones', F.int(p.T.rep), F.pct(p.T.repTasa) + ' de las impresiones'], ['ThruPlay', F.int(p.T.thru), 'Reproducciones completas'], ['Interacciones', F.int(p.T.inter), F.pct1(p.T.tasa) + ' de interacción'], ['Consumo', F.usd(p.T.costo), F.pct(p.T.costo / PLAN[k].ppto) + ' de lo asignado']]
+        .map(([a, b, c]) => `<div class="tile" style="--c:${col}"><small>${a}</small><b class="num">${b}</b><span>${c}</span></div>`).join('')}</div>
+      <div class="card" style="margin-bottom:20px"><h3>Segmento 1 vs Segmento 2</h3><p class="hint">Resultados por conjunto de anuncios. El alcance es el de cada conjunto y no se suma entre segmentos.</p>
+        <div class="segcmp">${['S1', 'S2'].map((s) => { const o = p.S[s]; return `<div class="sgc" style="--c:${SEGC[s]}"><div class="top"><img src="${SEGI[s]}" alt="${SEGN[s]}"><b>${SEGN[s]}<small>${SEGD[s]}</small></b></div><dl>
+          ${[['Alcance', F.int(o.alcance)], ['Impresiones', F.int(o.imp)], ['Frecuencia', F.d2(o.frec)], ['Reproducciones', F.int(o.rep)], ['Interacciones', F.int(o.inter)], ['% interacción', F.pct1(o.tasa)], ['ThruPlay', F.int(o.thru)], ['CPM', F.usd(o.cpm)], ['Consumo', F.usd(o.costo)]].map(([a, b]) => `<div><dt>${a}</dt><dd class="num">${b}</dd></div>`).join('')}</dl></div>`; }).join('')}</div></div>
+      <div class="grid g2" style="margin-bottom:20px">
+        <div class="card"><div style="display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;align-items:center"><h3>Por día</h3><div class="seg" data-p="${k}"></div></div><div class="keys"><span style="--k:var(--s1)">Segmento 1</span><span style="--k:var(--s2)">Segmento 2</span>${ultCurso ? '<span class="cur">Día en curso</span>' : ''}</div><div class="chart" id="ch-${k}"></div></div>
+        <div class="card"><h3>Creativos</h3><p class="hint">Mismo video en dos formatos; cada tarjeta muestra los resultados de su versión.</p><div class="cres">${Object.values(cre).sort((a, b) => b.imp - a.imp).map((c) => `<article class="cre" style="--c:${col}"><div class="th"><img src="img/cre_${c.img}.jpg" alt="Video de temporada ${FMT(c.img)}" loading="lazy"><span class="fmt">${FMT(c.img)}</span><span class="rd">${[...c.segs].sort().map((s) => `<span style="background:${SEGC[s]}">${s.replace('S', 'Seg. ')}</span>`).join('')}</span></div>
+          <div class="bd"><span class="nm">${esc(c.anuncio)} · ${FMT(c.img)}</span><div><span>Impresiones</span><b class="num">${F.int(c.imp)}</b></div><div><span>Interacciones</span><b class="num">${F.int(c.inter)}</b></div><div><span>% interacción</span><b class="num">${F.pct1(c.inter / c.imp)}</b></div><div><span>Participación</span><b class="num">${F.pct(c.imp / ctot)}</b></div></div></article>`).join('')}</div></div>
+      </div>
+      <div class="card"><h3>Audiencia</h3><p class="hint">Alcance por género (por segmento), edad y región.</p><div class="aud">
+        <div><h4>Género por segmento</h4>${['S1', 'S2'].map((s) => { const g = gen(s); return `<div class="gs"><div class="lb"><span>${SEGN[s]}</span><span>${F.int(p.S[s].alcance)} de alcance</span></div><div class="gbar"><i style="width:${g.m * 100}%;background:${col}">Mujer ${F.pct(g.m)}</i><i style="width:${g.h * 100}%;background:var(--ink)">Hombre ${F.pct(g.h)}</i></div></div>`; }).join('')}</div>
+        <div style="--c:${col}"><h4>Edad</h4>${p.edad.map((e) => `<div class="hb"><span>${e.seg}</span><div><i style="width:${e.v / emx * 100}%"></i></div><b class="num">${F.pct(e.v / et)}</b></div>`).join('')}</div>
+        <div style="--c:var(--g2)"><h4>Región · top 6</h4>${rg.map((e) => `<div class="hb"><span>${e.seg}</span><div><i style="width:${e.v / rmx * 100}%"></i></div><b class="num">${F.pct(e.v / rt)}</b></div>`).join('')}</div>
+      </div></div>`; };
+  document.getElementById('p-fb').innerHTML = platSec('fb');
+  document.getElementById('p-ig').innerHTML = platSec('ig');
+
+  // TikTok
+  document.getElementById('ttTiles').innerHTML = [['Views', F.int(TTT.views), F.pct1(TTT.views / PLAN.tt.views) + ' de la meta'], ['Nuevos seguidores', F.int(TTT.seg), F.pct1(TTT.seg / PLAN.tt.seguidores) + ' de la meta'], ['Costo por view', F.usd4(TTT.cpv), F.int(TTT.perfil) + ' visitas al perfil'], ['Consumo', F.usd(TTT.costo), F.pct(TTT.costo / PLAN.tt.ppto) + ' de lo asignado']]
+    .map(([a, b, c]) => `<div class="tile" style="--c:var(--tt-r)"><small>${a}</small><b class="num">${b}</b><span>${c}</span></div>`).join('');
+  document.getElementById('ttSide').innerHTML = `<div>${icon('heart')}${F.M(TTT.likes)}</div><div>${icon('play')}${F.M(TTT.views)}</div>`;
+  document.getElementById('ttVid').textContent = `${F.int(TTT.views)} views · ${F.int(TTT.likes)} me gusta · ${F.usd(TTT.costo)}`;
+  const pbar = (arr, id) => { const mx = Math.max(...arr.map((e) => e.v)); document.getElementById(id).innerHTML = arr.filter((e) => e.v > 0).map((e) => `<div class="hb"><span>${e.seg}</span><div><i style="width:${e.v / mx * 100}%"></i></div><b class="num">${F.pct(e.v)}</b></div>`).join(''); };
+  pbar(TT.edad, 'ttEdad'); pbar(TT.region, 'ttReg');
+
+  // Gráficos de barras agrupadas
+  const bars = (box, cats, series, fmt, tipLines) => { const W = Math.max(box.clientWidth, 260), H = Math.max(box.clientHeight, 200), mg = { t: 24, r: 6, b: 26, l: 6 };
+    const max = Math.max(1, ...series.flatMap((s) => s.v)) * 1.18, gw = (W - mg.l - mg.r) / cats.length, n = series.length, bw = Math.min(54, gw * .8 / n), y = (v) => H - mg.b - v / max * (H - mg.t - mg.b);
+    let g = `<line x1="${mg.l}" x2="${W - mg.r}" y1="${y(0)}" y2="${y(0)}" style="stroke:var(--ink);stroke-width:2"></line><defs><pattern id="hz" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="8" height="8" fill="#fff"></rect><rect width="4" height="8" fill="rgba(0,0,0,.18)"></rect></pattern></defs>`;
+    cats.forEach((c, i) => { const x0 = mg.l + i * gw + (gw - bw * n) / 2, cur = enCurso(c);
+      series.forEach((s, j) => { const v = s.v[i] || 0, x = x0 + j * bw;
+        g += `<rect x="${x + 2}" y="${y(v)}" width="${bw - 4}" height="${y(0) - y(v)}" rx="6" style="fill:${s.c};stroke:var(--ink);stroke-width:2"></rect>` + (cur ? `<rect x="${x + 2}" y="${y(v)}" width="${bw - 4}" height="${y(0) - y(v)}" rx="6" fill="url(#hz)" opacity=".55"></rect>` : '')
+          + (v && bw >= 40 ? `<text x="${x + bw / 2}" y="${y(v) - 6}" text-anchor="middle" style="fill:var(--ink);font-weight:900">${fmt(v)}</text>` : ''); });
+      g += `<text x="${mg.l + i * gw + gw / 2}" y="${H - 6}" text-anchor="middle">${F.fecha(c)}${cur ? ' (en curso)' : ''}</text><rect data-i="${i}" x="${mg.l + i * gw}" y="${mg.t}" width="${gw}" height="${H - mg.t - mg.b}" fill="transparent"></rect>`; });
+    box.innerHTML = `<svg viewBox="0 0 ${W} ${H}" role="img">${g}</svg>`; const tp = tipFor(box);
+    box.querySelectorAll('rect[data-i]').forEach((r) => { const i = +r.dataset.i; r.addEventListener('pointermove', (ev) => tp.show(ev, tipLines(i))); r.addEventListener('pointerleave', tp.hide); }); };
+  const MET = [['impresiones', 'Impresiones'], ['alcance', 'Alcance del día'], ['reproducciones', 'Reproducciones'], ['interacciones', 'Interacciones'], ['costo', 'Consumo']];
+  const fmtM = (m) => (m === 'costo' ? (v) => '$' + nf(2).format(v) : F.M);
+  const state = { fb: 'impresiones', ig: 'impresiones', dia: 'impresiones' };
+  const drawPlat = (k) => { const p = P[k], cats = [...new Set(p.diario.map((r) => r.fecha))].sort(), m = state[k], v = (s) => cats.map((f) => (p.diario.find((r) => r.fecha === f && r.seg === s) || {})[m] || 0);
+    bars(document.getElementById('ch-' + k), cats, [{ c: 'var(--s1)', v: v('S1') }, { c: 'var(--s2)', v: v('S2') }], fmtM(m), (i) => { const f = cats[i]; return [F.fecha(f) + (enCurso(f) ? ' (en curso)' : ''), ...['S1', 'S2'].map((s) => { const r = p.diario.find((x) => x.fecha === f && x.seg === s) || {}; return `${SEGN[s]}: ${m === 'costo' ? F.usd(r[m] || 0) : F.int(r[m] || 0)}`; })]; }); };
+  document.querySelectorAll('.seg[data-p]').forEach((el) => { const k = el.dataset.p; el.innerHTML = MET.map(([a, b]) => `<button data-m="${a}" class="${a === state[k] ? 'on' : ''}">${b}</button>`).join('');
+    el.addEventListener('click', (e) => { const b = e.target.closest('button'); if (!b) return; state[k] = b.dataset.m; el.querySelectorAll('button').forEach((x) => x.classList.toggle('on', x === b)); drawPlat(k); }); });
+
+  // Entrega diaria general
+  const MD = [['impresiones', 'Impresiones'], ['reproducciones', 'Reproducciones y views'], ['interacciones', 'Interacciones'], ['costo', 'Consumo']];
+  const SER = [['fb', 'S1', 'Facebook · Seg. 1', '#1877f2'], ['fb', 'S2', 'Facebook · Seg. 2', '#7fb2f7'], ['ig', 'S1', 'Instagram · Seg. 1', '#d62976'], ['ig', 'S2', 'Instagram · Seg. 2', '#f08bb8'], ['tt', '', 'TikTok', '#111111']];
+  const valDia = (k, s, f, m) => { if (k === 'tt') { const r = TT.diario.find((x) => x.fecha === f) || {}; return m === 'reproducciones' ? r.views || 0 : m === 'costo' ? r.costo || 0 : m === 'impresiones' ? 0 : m === 'interacciones' ? (TT.videos.find((x) => x.fecha === f) || {}).likes || 0 : 0; } return (P[k].diario.find((x) => x.fecha === f && x.seg === s) || {})[m] || 0; };
+  const drawDia = () => { const m = state.dia, ser = SER.filter(([k]) => k !== 'tt' || m !== 'impresiones');
+    document.getElementById('keysDia').innerHTML = ser.map(([, , n, c]) => `<span style="--k:${c}">${n}${n === 'TikTok' && m === 'interacciones' ? ' (me gusta)' : ''}</span>`).join('') + (ultCurso ? '<span class="cur">Día en curso</span>' : '');
+    bars(document.getElementById('chDia'), fechas, ser.map(([k, s, , c]) => ({ c, v: fechas.map((f) => valDia(k, s, f, m)) })), fmtM(m), (i) => [F.fecha(fechas[i]) + (enCurso(fechas[i]) ? ' (en curso)' : ''), ...ser.map(([k, s, n]) => `${n}: ${m === 'costo' ? F.usd(valDia(k, s, fechas[i], m)) : F.int(valDia(k, s, fechas[i], m))}`)]); };
+  { const el = document.getElementById('segDia'); el.innerHTML = MD.map(([a, b]) => `<button data-m="${a}" class="${a === state.dia ? 'on' : ''}">${b}</button>`).join('');
+    el.addEventListener('click', (e) => { const b = e.target.closest('button'); if (!b) return; state.dia = b.dataset.m; el.querySelectorAll('button').forEach((x) => x.classList.toggle('on', x === b)); drawDia(); }); }
+  document.getElementById('tblDia').innerHTML = '<thead><tr><th>Fecha</th><th>Plataforma</th><th>Segmento</th><th>Alcance</th><th>Impresiones</th><th>Reproducciones</th><th>Interacciones</th><th>CPM</th><th>Consumo</th></tr></thead><tbody>'
+    + fechas.flatMap((f) => [...['fb', 'ig'].flatMap((k) => ['S1', 'S2'].map((s) => { const r = P[k].diario.find((x) => x.fecha === f && x.seg === s); return r ? `<tr class="${enCurso(f) ? 'cur' : ''}"><td>${F.fecha(f)}${enCurso(f) ? ' (en curso)' : ''}</td><td>${PN[k]}</td><td>${SEGN[s]}</td><td class="num">${F.int(r.alcance)}</td><td class="num">${F.int(r.impresiones)}</td><td class="num">${F.int(r.reproducciones)}</td><td class="num">${F.int(r.interacciones)}</td><td class="num">${F.usd(r.costo / r.impresiones * 1000)}</td><td class="num">${F.usd(r.costo)}</td></tr>` : ''; })),
+      ...TT.diario.filter((r) => r.fecha === f).map((r) => `<tr><td>${F.fecha(f)}</td><td>TikTok</td><td>Todo el público</td><td>—</td><td>—</td><td class="num">${F.int(r.views)} views</td><td class="num">${F.int(r.seguidores)} seguidores</td><td>—</td><td class="num">${F.usd(r.costo)}</td></tr>`)]).join('') + '</tbody>';
+
+  // Hallazgos estratégicos
+  { const fb = P.fb, ig = P.ig, igDif = 1 - ig.cpm / PLAN.ig.cpm, fbDif = 1 - fb.cpm / PLAN.fb.cpm;
+    const igS = ig.S, fbS = fb.S, v916 = Object.values(ig.creativos.reduce((a, c) => { (a[c.img] = a[c.img] || { img: c.img, imp: 0, inter: 0 }); a[c.img].imp += c.impresiones; a[c.img].inter += c.interacciones; return a; }, {}));
+    const vert = v916.find((c) => c.img === '958293898'), sq = v916.find((c) => c.img !== '958293898');
+    const e1834 = sum(fb.edad.filter((e) => /^(18|25)/.test(e.seg)), 'v') / sum(fb.edad, 'v'), mga = (fb.region.find((r) => r.seg === 'Managua') || { v: 0 }).v / sum(fb.region, 'v');
+    const ttMga = (TT.region.find((r) => r.seg === 'Managua') || { v: 0 }).v, tt2534 = (TT.edad.find((e) => e.seg === '25-34') || { v: 0 }).v;
+    const mejorSeg = (o) => (o.S.S2.tasa > o.S.S1.tasa ? 'S2' : 'S1');
+    const cards = [
+      ['Eficiencia en Instagram', 'var(--ig)', `Instagram trabaja con un CPM de <b>${F.usd(ig.cpm)}</b>, <b>${F.pct(igDif)}</b> por debajo de los ${F.usd(PLAN.ig.cpm)} del plan, y ya lleva el <b>${F.pct(ig.alcance / PLAN.ig.alcance)}</b> de su meta de alcance en ${diasT === 1 ? 'un día' : diasT + ' días'}. Facebook se mantiene ${fbDif > .005 ? F.pct(fbDif) + ' por debajo' : 'en línea con'} su CPM planificado (${F.usd(fb.cpm)}).`,
+        'Con este costo, el presupuesto de Instagram puede superar la meta de alcance; se puede sumar frecuencia hacia +2 en las fechas de mayor consumo (24, 25 y 31 dic).'],
+      ['El video se reproduce', 'var(--or)', `En Meta, el video suma <b>${F.int(fb.T.rep + ig.T.rep)}</b> reproducciones: el <b>${F.pct(fb.T.repTasa)}</b> de las impresiones en Facebook y el <b>${F.pct(ig.T.repTasa)}</b> en Instagram. La pieza navideña con el panda y el alien detiene el scroll.`,
+        'Mantener el video como pieza central y, si se produce una versión corta, abrir con los personajes en los primeros segundos para sumar reproducciones completas (ThruPlay).'],
+      ['Formato vertical en Instagram', 'var(--pu)', vert && sq ? `La versión vertical 9:16 logra <b>${F.pct1(vert.inter / vert.imp)}</b> de interacción frente a <b>${F.pct1(sq.inter / sq.imp)}</b> del formato cuadrado en Instagram: el formato nativo de Reels e Historias conecta mejor.` : 'El video se adapta a los formatos nativos de cada ubicación de Instagram.',
+        'Priorizar el 9:16 en Instagram para ambos segmentos y reservar el 1:1 para el feed de Facebook.'],
+      [mejorSeg(ig) === 'S2' ? 'Familias que interactúan' : 'Jóvenes que interactúan', SEGC[mejorSeg(ig)], `En Instagram, el ${SEGN[mejorSeg(ig)]} (${SEGD[mejorSeg(ig)].toLowerCase()}) tiene una tasa de interacción de <b>${F.pct1(ig.S[mejorSeg(ig)].tasa)}</b> frente a <b>${F.pct1(ig.S[mejorSeg(ig) === 'S1' ? 'S2' : 'S1'].tasa)}</b> del otro segmento; en Facebook ambos segmentos rondan el <b>${F.pct1(fb.T.tasa)}</b>.`,
+        mejorSeg(ig) === 'S2' ? 'Reforzar con el Segmento 2 los momentos de comidas y reuniones familiares de Navidad y Año Nuevo, destacando la presentación de 3 litros para compartir.' : 'Reforzar con el Segmento 1 las salidas y reuniones con amigos de fin de año, destacando la presentación de 350 ml para llevar.'],
+      ['Facebook como motor de conversación', 'var(--fb)', `Facebook genera <b>${F.int(fb.T.inter)}</b> interacciones, con una tasa de <b>${F.pct1(fb.T.tasa)}</b>, y concentra el <b>${F.pct(fb.T.inter / (fb.T.inter + ig.T.inter))}</b> de la conversación de Meta con la misma inversión que Instagram.`,
+        'Aprovechar la conversación en Facebook con respuestas de la marca en los comentarios y una publicación de seguimiento cerca de Año Nuevo.'],
+      ['TikTok arranca con fuerza', 'var(--tt-r)', `En su primer día, TikTok suma <b>${F.int(TTT.views)}</b> views (<b>${F.pct(TTT.views / PLAN.tt.views)}</b> de la meta) y <b>${F.int(TTT.seg)}</b> nuevos seguidores (<b>${F.pct(TTT.seg / PLAN.tt.seguidores)}</b>), a <b>${F.usd4(TTT.cpv)}</b> por view. El <b>${F.pct(tt2534)}</b> del público tiene entre 25 y 34 años y el <b>${F.pct(ttMga)}</b> está en Managua.`,
+        `Mantener el ritmo de TikTok y sumar contenido orgánico con los personajes para convertir las visitas al perfil en seguidores; en Meta, el <b>${F.pct(e1834)}</b> del alcance de Facebook tiene entre 18 y 34 años y Managua concentra el <b>${F.pct(mga)}</b>.`]
+    ];
+    document.getElementById('finds').innerHTML = cards.map(([t, c, tx, op]) => `<div class="find" style="--c:${c}"><span class="tg">${t}</span><p class="jx">${tx}</p><p class="op jx"><b>Oportunidad:</b> ${op}</p></div>`).join('');
+    document.getElementById('closeTxt').textContent = `Reporte de pauta digital · Facebook, Instagram y TikTok · Del 21 dic al 3 ene · Datos al ${F.fecha(ult)}${ultCurso ? ' (en curso)' : ''}.`; }
+
+  // Animaciones y navegación
+  const grow = () => document.querySelectorAll('[data-w]').forEach((i) => { const r = i.getBoundingClientRect(); if (r.top < innerHeight && !i.style.width) i.style.width = i.dataset.w + '%'; });
+  const links = [...document.querySelectorAll('#links a')];
+  const spy = () => { let cur = null; links.forEach((a) => { const t = document.getElementById(a.dataset.t); if (t && t.getBoundingClientRect().top <= 120) cur = a.dataset.t; }); links.forEach((a) => a.classList.toggle('on', a.dataset.t === cur)); const on = links.find((a) => a.classList.contains('on')), box = document.getElementById('links'); if (on && (on.offsetLeft < box.scrollLeft || on.offsetLeft + on.offsetWidth > box.scrollLeft + box.clientWidth)) box.scrollLeft = on.offsetLeft - 16; };
+  addEventListener('scroll', () => requestAnimationFrame(() => { spy(); grow(); }), { passive: true });
+  const layout = () => { drawPlat('fb'); drawPlat('ig'); drawDia(); grow(); spy(); };
+  layout(); setTimeout(grow, 300);
+  let w = innerWidth, t; addEventListener('resize', () => { clearTimeout(t); t = setTimeout(() => { if (innerWidth !== w) { w = innerWidth; layout(); } }, 150); });
+})();
+</script>
+</body>
+</html>
