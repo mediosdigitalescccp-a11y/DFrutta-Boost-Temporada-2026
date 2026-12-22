@@ -224,13 +224,16 @@ section.sec { padding: 46px 0 8px; scroll-margin-top: 70px; }
 /* TikTok */
 .ttv { display: grid; grid-template-columns: 300px 1fr; gap: 20px; align-items: stretch; }
 .ttcard { background: var(--tt); color: #fff; border-radius: 24px; border: 3px solid var(--ink); box-shadow: var(--sh); overflow: hidden; display: flex; flex-direction: column; }
-.ttcard .scr { position: relative; flex: 1; min-height: 300px; background: url(img/bg_rayos.webp) center / cover; display: grid; place-items: end center; }
+.ttcard .scr { position: relative; aspect-ratio: 9 / 16; background: #0e2a52; }
+.ttcard .scr video { width: 100%; height: 100%; object-fit: cover; display: block; }
 .ttcard .scr img { width: 92%; }
 .ttcard .scr .pl { position: absolute; inset: 0; display: grid; place-items: center; }
 .ttcard .scr .pl span { width: 64px; height: 64px; border-radius: 50%; background: rgba(0, 0, 0, .55); display: grid; place-items: center; border: 3px solid #fff; }
-.ttcard .scr .side { position: absolute; right: 10px; bottom: 16px; display: grid; gap: 12px; text-align: center; font-weight: 900; font-size: 12px; text-shadow: 1px 1px 0 #000; }
+.ttcard .scr .side { position: absolute; right: 10px; bottom: 64px; pointer-events: none; display: grid; gap: 12px; text-align: center; font-weight: 900; font-size: 12px; text-shadow: 1px 1px 0 #000; }
 .ttcard .scr .side svg { width: 28px; height: 28px; margin: 0 auto 2px; }
 .ttcard .bd { padding: 12px 16px; }
+.ttr { display: flex; flex-direction: column; gap: 20px; min-width: 0; } .ttr > .grid { flex: 1; } .tiles.ttt { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.ttr > .grid > .card { display: flex; flex-direction: column; } #ttEdad, #ttReg { flex: 1; display: flex; flex-direction: column; justify-content: space-evenly; }
 .ttcard .bd b { display: block; font-weight: 900; }
 .ttcard .bd small { color: #bbb; font-weight: 600; font-size: 12px; }
 
@@ -278,7 +281,7 @@ section.sec { padding: 46px 0 8px; scroll-margin-top: 70px; }
   .hero .wrap { grid-template-columns: 1fr; min-height: 0; gap: 0; padding-bottom: 0; }
   .hero-art { min-height: 300px; }
   .bubble::after { display: none; }
-  .tiles, .tiles.t4 { grid-template-columns: 1fr 1fr; }
+  .tiles, .tiles.t4, .tiles.ttt { grid-template-columns: 1fr 1fr; }
   .rac, .kpis, .g2, .g3, .segcmp, .aud, .finds, .ttv { grid-template-columns: 1fr; }
   .kpis .kp:last-child, .rac .card.r, .aud > div:first-child { grid-column: auto; }
   .rac .card.r { grid-template-columns: 1fr; } .rac .card.r img { display: none; }
@@ -386,13 +389,13 @@ section.sec { padding: 46px 0 8px; scroll-margin-top: 70px; }
 
   <section class="sec" id="tiktok"><div class="wrap">
     <div class="pban" style="--c:#111"><svg class="ic"><use href="#i-tt"/></svg><div><h2>TikTok</h2><p>Video de temporada · Objetivo: views y seguidores</p></div><img class="m" src="img/duo.webp" alt=""></div>
-    <div class="tiles t4" id="ttTiles" style="margin-bottom:20px"></div>
-    <div class="ttv">
-      <div class="ttcard"><div class="scr"><img src="img/duo.webp" alt="Panda y alien de DFrutta"><div class="pl"><span><svg width="30" height="30"><use href="#i-play"/></svg></span></div><div class="side" id="ttSide"></div></div><div class="bd"><b>Video de temporada</b><small id="ttVid"></small></div></div>
+        <div class="ttv">
+      <div class="ttcard"><div class="scr"><video src="img/saludo_navidad.mp4" poster="img/saludo_poster.jpg" controls playsinline preload="metadata" aria-label="Video Saludo de Navidad DFrutta"></video><div class="side" id="ttSide"></div></div><div class="bd"><b>Saludo de Navidad · 15 s</b><small id="ttVid"></small></div></div>
+      <div class="ttr"><div class="tiles ttt" id="ttTiles"></div>
       <div class="grid g2">
         <div class="card" style="--c:var(--tt-r)"><h3>Edad</h3><p class="hint">Distribución del alcance en TikTok.</p><div id="ttEdad"></div></div>
         <div class="card" style="--c:#0fb5b0"><h3>Región</h3><p class="hint">Distribución del alcance por departamento.</p><div id="ttReg"></div></div>
-      </div>
+      </div></div>
     </div>
   </div></section>
 
@@ -422,7 +425,7 @@ section.sec { padding: 46px 0 8px; scroll-margin-top: 70px; }
   <div class="conf"><div class="wrap"><svg><use href="#i-lock"/></svg><span><b>Información confidencial.</b> Elaborado por CCCP UM Nicaragua para DFrutta. Prohibida su distribución sin autorización.</span></div></div>
 </footer>
 
-<script src="datos.js?v=202612222130"></script>
+<script src="datos.js?v=202612222300"></script>
 <script>
 (() => {
   const D = window.DF;
@@ -521,7 +524,7 @@ section.sec { padding: 46px 0 8px; scroll-margin-top: 70px; }
   document.getElementById('p-ig').innerHTML = platSec('ig');
 
   // TikTok
-  document.getElementById('ttTiles').innerHTML = [['Views', F.int(TTT.views), F.pct1(TTT.views / PLAN.tt.views) + ' de la meta'], ['Nuevos seguidores', F.int(TTT.seg), F.pct1(TTT.seg / PLAN.tt.seguidores) + ' de la meta'], ['Costo por view', F.usd4(TTT.cpv), F.int(TTT.perfil) + ' visitas al perfil'], ['Consumo', F.usd(TTT.costo), F.pct(TTT.costo / PLAN.tt.ppto) + ' de lo asignado']]
+  document.getElementById('ttTiles').innerHTML = [['Views', F.int(TTT.views), F.pct1(TTT.views / PLAN.tt.views) + ' de la meta'], ['Nuevos seguidores', F.int(TTT.seg), F.pct1(TTT.seg / PLAN.tt.seguidores) + ' de la meta'], ['Me gusta', F.int(TTT.likes), F.pct1(TTT.likes / TTT.views) + ' de los views'], ['Visitas al perfil', F.int(TTT.perfil), 'Desde el video'], ['Costo por view', F.usd4(TTT.cpv), 'Costo por seguidor ' + F.usd(TTT.costo / TTT.seg)], ['Consumo', F.usd(TTT.costo), F.pct(TTT.costo / PLAN.tt.ppto) + ' de lo asignado']]
     .map(([a, b, c]) => `<div class="tile" style="--c:var(--tt-r)"><small>${a}</small><b class="num">${b}</b><span>${c}</span></div>`).join('');
   document.getElementById('ttSide').innerHTML = `<div>${icon('heart')}${F.M(TTT.likes)}</div><div>${icon('play')}${F.M(TTT.views)}</div>`;
   document.getElementById('ttVid').textContent = `${F.int(TTT.views)} views · ${F.int(TTT.likes)} me gusta · ${F.usd(TTT.costo)}`;
@@ -564,22 +567,20 @@ section.sec { padding: 46px 0 8px; scroll-margin-top: 70px; }
 
   // Hallazgos estratégicos
   { const fb = P.fb, ig = P.ig, igDif = 1 - ig.cpm / PLAN.ig.cpm, fbDif = 1 - fb.cpm / PLAN.fb.cpm;
-    const e1834 = sum(fb.edad.filter((e) => /^(18|25)/.test(e.seg)), 'v') / sum(fb.edad, 'v'), mga = (fb.region.find((r) => r.seg === 'Managua') || { v: 0 }).v / sum(fb.region, 'v');
     const ttMga = (TT.region.find((r) => r.seg === 'Managua') || { v: 0 }).v, tt2534 = (TT.edad.find((e) => e.seg === '25-34') || { v: 0 }).v;
-    const mejorSeg = (o) => (o.S.S2.tasa > o.S.S1.tasa ? 'S2' : 'S1');
     const cards = [
       ['Eficiencia en Instagram', 'var(--ig)', `Instagram trabaja con un CPM de <b>${F.usd(ig.cpm)}</b>, <b>${F.pct(igDif)}</b> por debajo de los ${F.usd(PLAN.ig.cpm)} del plan, y ya lleva el <b>${F.pct(ig.alcance / PLAN.ig.alcance)}</b> de su meta de alcance en ${diasT === 1 ? 'un día' : diasT + ' días'}. Facebook se mantiene ${fbDif > .005 ? F.pct(fbDif) + ' por debajo' : 'en línea con'} su CPM planificado (${F.usd(fb.cpm)}).`,
         'Con este costo, el presupuesto de Instagram puede superar la meta de alcance; se puede sumar frecuencia hacia +2 en las fechas de mayor consumo (24, 25 y 31 dic).'],
-      ['El video se reproduce', 'var(--or)', `En Meta, el video suma <b>${F.int(fb.T.rep + ig.T.rep)}</b> reproducciones: el <b>${F.pct(fb.T.repTasa)}</b> de las impresiones en Facebook y el <b>${F.pct(ig.T.repTasa)}</b> en Instagram. La pieza navideña con el panda y el alien detiene el scroll.`,
-        'Mantener el video como pieza central y, si se produce una versión corta, abrir con los personajes en los primeros segundos para sumar reproducciones completas (ThruPlay).'],
-      ['Interacción a bajo costo', 'var(--pu)', `Cada interacción cuesta <b>${F.usd(fb.T.costo / fb.T.inter)}</b> en Facebook y <b>${F.usd(ig.T.costo / ig.T.inter)}</b> en Instagram: el video genera <b>${F.int(fb.T.inter + ig.T.inter)}</b> interacciones en Meta con un consumo de ${F.usd(fb.T.costo + ig.T.costo)}.`,
+      ['El video capta la atención', 'var(--or)', `El saludo navideño de 15 segundos suma <b>${F.int(fb.T.rep + ig.T.rep)}</b> reproducciones en Meta: el <b>${F.pct(fb.T.repTasa)}</b> de las impresiones de Facebook y el <b>${F.pct(ig.T.repTasa)}</b> de las de Instagram se convierten en reproducción, una señal de que la pieza conecta desde el primer contacto.`,
+        'Sostener la misma pieza durante los 14 días con una frecuencia controlada, concentrando la entrega en las fechas de mayor consumo (24, 25 y 31 dic) para cuidar el desgaste del creativo.'],
+      ['Interacción a bajo costo', 'var(--pu)', `Cada interacción cuesta <b>${F.usd4(fb.T.costo / fb.T.inter)}</b> en Facebook y <b>${F.usd4(ig.T.costo / ig.T.inter)}</b> en Instagram: el video genera <b>${F.int(fb.T.inter + ig.T.inter)}</b> interacciones en Meta con un consumo de ${F.usd(fb.T.costo + ig.T.costo)}.`,
         'Aprovechar este costo para mantener activa la conversación en las fechas clave, respondiendo comentarios y reforzando el mensaje de temporada.'],
-      [mejorSeg(ig) === 'S2' ? 'Familias que interactúan' : 'Jóvenes que interactúan', SEGC[mejorSeg(ig)], `En Instagram, el ${SEGN[mejorSeg(ig)]} (${SEGD[mejorSeg(ig)].toLowerCase()}) tiene una tasa de interacción de <b>${F.pct1(ig.S[mejorSeg(ig)].tasa)}</b> frente a <b>${F.pct1(ig.S[mejorSeg(ig) === 'S1' ? 'S2' : 'S1'].tasa)}</b> del otro segmento; en Facebook ambos segmentos rondan el <b>${F.pct1(fb.T.tasa)}</b>.`,
-        mejorSeg(ig) === 'S2' ? 'Reforzar con el Segmento 2 los momentos de comidas y reuniones familiares de Navidad y Año Nuevo, con un mensaje de compartir en familia.' : 'Reforzar con el Segmento 1 las salidas y reuniones con amigos de fin de año, con un mensaje fresco para compartir con amigos.'],
+      ['Inversión equilibrada entre audiencias', 'var(--g2)', `El presupuesto se reparte de forma pareja entre los dos segmentos: en Facebook, el Segmento 1 lleva el <b>${F.pct(fb.S.S1.costo / fb.T.costo)}</b> del consumo y el Segmento 2 el <b>${F.pct(fb.S.S2.costo / fb.T.costo)}</b>, con un CPM de <b>${F.usd(fb.S.S1.cpm)}</b> y <b>${F.usd(fb.S.S2.cpm)}</b>. Ambas audiencias del plan reciben la misma presencia de marca.`,
+        'Mantener el reparto parejo y, al cierre de la primera semana, evaluar el costo por interacción de cada segmento para orientar el presupuesto restante hacia el de mejor respuesta.'],
       ['Facebook como motor de conversación', 'var(--fb)', `Facebook genera <b>${F.int(fb.T.inter)}</b> interacciones, con una tasa de <b>${F.pct1(fb.T.tasa)}</b>, y concentra el <b>${F.pct(fb.T.inter / (fb.T.inter + ig.T.inter))}</b> de la conversación de Meta con la misma inversión que Instagram.`,
-        'Aprovechar la conversación en Facebook con respuestas de la marca en los comentarios y una publicación de seguimiento cerca de Año Nuevo.'],
+        'Gestionar la comunidad en los comentarios del anuncio, con respuestas de la marca en el tono de los personajes, para prolongar la conversación sin necesidad de nuevas piezas.'],
       ['TikTok arranca con fuerza', 'var(--tt-r)', `En su primer día, TikTok suma <b>${F.int(TTT.views)}</b> views (<b>${F.pct(TTT.views / PLAN.tt.views)}</b> de la meta) y <b>${F.int(TTT.seg)}</b> nuevos seguidores (<b>${F.pct(TTT.seg / PLAN.tt.seguidores)}</b>), a <b>${F.usd4(TTT.cpv)}</b> por view. El <b>${F.pct(tt2534)}</b> del público tiene entre 25 y 34 años y el <b>${F.pct(ttMga)}</b> está en Managua.`,
-        `Mantener el ritmo de TikTok y sumar contenido orgánico con los personajes para convertir las visitas al perfil en seguidores; en Meta, el <b>${F.pct(e1834)}</b> del alcance de Facebook tiene entre 18 y 34 años y Managua concentra el <b>${F.pct(mga)}</b>.`]
+        `A este ritmo, la meta de views se alcanzaría en el día <b>${Math.ceil(PLAN.tt.views / (TTT.views / TT.diario.length))}</b> y la de seguidores en el día <b>${Math.ceil(PLAN.tt.seguidores / (TTT.seg / TT.diario.length))}</b>, lo que deja margen para consolidar comunidad durante el resto de la temporada.`]
     ];
     document.getElementById('finds').innerHTML = cards.map(([t, c, tx, op]) => `<div class="find" style="--c:${c}"><span class="tg">${t}</span><p class="jx">${tx}</p><p class="op jx"><b>Oportunidad:</b> ${op}</p></div>`).join('');
     document.getElementById('closeTxt').textContent = `Reporte de pauta digital · Facebook, Instagram y TikTok · Del 21 dic al 3 ene · Datos al ${F.fecha(ult)}${ultCurso ? ' (en curso)' : ''}.`; }
