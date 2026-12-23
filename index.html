@@ -146,6 +146,7 @@ section.sec { padding: 46px 0 8px; scroll-margin-top: 70px; }
 .donut .c { position: absolute; inset: 0; display: grid; place-items: center; text-align: center; pointer-events: none; }
 .donut .c b { display: block; font-size: 25px; font-weight: 900; }
 .donut .c small { font-size: 11px; font-weight: 800; text-transform: uppercase; color: var(--muted); }
+.inv > .card { display: flex; flex-direction: column; } #invRows { flex: 1; display: flex; flex-direction: column; justify-content: space-between; } #invRows .irow { flex: 1; } #invRows .irow.hd { flex: none; } #invRows .irow.tot { flex: none; }
 .irow { display: grid; grid-template-columns: 150px 1fr 110px 110px; gap: 12px; align-items: center; padding: 12px 0; border-bottom: 2px dashed var(--line); }
 .irow:last-child { border-bottom: 0; }
 .irow.hd { font-size: 11px; font-weight: 800; text-transform: uppercase; color: var(--muted); padding-top: 0; }
@@ -384,10 +385,10 @@ section.sec { padding: 46px 0 8px; scroll-margin-top: 70px; }
   </div></section>
 
   <section class="sec" id="inversion"><div class="wrap">
-    <div class="sh"><span class="n">4</span><h2>Inversión</h2><p>Distribución del presupuesto del plan y consumo registrado en cada plataforma.</p></div>
+    <div class="sh"><span class="n">4</span><h2>Inversión</h2><p>Inversión asignada a cada plataforma y consumo registrado a la fecha.</p></div>
     <div class="inv">
-      <div class="card"><h3>Plan por canal</h3><p class="hint">Un tercio del presupuesto para cada plataforma.</p><div class="donut" id="donut"></div></div>
-      <div class="card"><h3>Consumo por plataforma</h3><p class="hint">Inversión registrada en cada plataforma frente al presupuesto asignado.</p><div id="invRows"></div><p class="foot">El presupuesto del plan incluye la comisión de agencia; el consumo es lo invertido directamente en cada plataforma.</p></div>
+      <div class="card"><h3>Inversión por plataforma</h3><p class="hint">Un tercio de la inversión para cada plataforma.</p><div class="donut" id="donut"></div></div>
+      <div class="card"><h3>Consumo por plataforma</h3><p class="hint">Consumo registrado en cada plataforma frente a la inversión asignada.</p><div id="invRows"></div></div>
     </div>
   </div></section>
 
@@ -432,11 +433,11 @@ section.sec { padding: 46px 0 8px; scroll-margin-top: 70px; }
   <div class="conf"><div class="wrap"><svg><use href="#i-lock"/></svg><span><b>Información confidencial.</b> Elaborado por CCCP UM Nicaragua para DFrutta. Prohibida su distribución sin autorización.</span></div></div>
 </footer>
 
-<script src="datos.js?v=202612230000"></script>
+<script src="datos.js?v=202612230100"></script>
 <script>
 (() => {
   const D = window.DF;
-  const PLAN = { fb: { alcance: 754972, impresiones: 1893801, cpm: 0.18, frec: 2, ppto: 362 }, ig: { alcance: 379921, impresiones: 739665, cpm: 0.45, frec: 2, ppto: 362 }, tt: { views: 30630, seguidores: 1000, ppto: 362 } };
+  const PLAN = { fb: { alcance: 754972, impresiones: 1893801, cpm: 0.18, frec: 2, ppto: 333 }, ig: { alcance: 379921, impresiones: 739665, cpm: 0.45, frec: 2, ppto: 333 }, tt: { views: 30630, seguidores: 1000, ppto: 333 } };
   const INI = '2026-12-21', FIN = '2027-01-03', DIAS = 14;
   const MES = ['ene', 'feb', 'mar', 'abr', 'may', 'jun', 'jul', 'ago', 'sep', 'oct', 'nov', 'dic'];
   const nf = (d) => new Intl.NumberFormat('en-US', { maximumFractionDigits: d, minimumFractionDigits: d });
@@ -485,11 +486,11 @@ section.sec { padding: 46px 0 8px; scroll-margin-top: 70px; }
   // KPIs vs avance
   const kr = (lbl, val, meta, col, fmt = F.int, extra = '') => { const p = val / meta; return `<div class="kr" style="--c:${col}"><div class="t"><span>${lbl}</span><b class="num">${fmt(val)}</b></div><div class="bar"><i data-w="${Math.min(100, p * 100)}"></i><u style="left:${Math.min(100, diasT / DIAS * 100)}%" title="Avance del periodo"></u></div><div class="ft"><span>Meta: ${fmt(meta)}</span><em>${F.pct1(p)}</em></div>${extra}</div>`; };
   const kpiMeta = (k) => { const p = P[k], pl = PLAN[k], dif = 1 - p.cpm / pl.cpm;
-    return `<div class="card kp" style="--c:${PC[k]}"><div class="hd">${icon(k)}<b>${PN[k]}</b><span>${F.usd(pl.ppto)} plan</span></div>
+    return `<div class="card kp" style="--c:${PC[k]}"><div class="hd">${icon(k)}<b>${PN[k]}</b><span>${F.usd(pl.ppto)} asignado</span></div>
       ${kr('Alcance', p.alcance, pl.alcance, PC[k])}${kr('Impresiones', p.T.imp, pl.impresiones, PC[k])}${kr('Frecuencia', p.frecuencia, pl.frec, PC[k], F.d2)}
       <div class="kr" style="--c:${PC[k]}"><div class="t"><span>CPM</span><b class="num">${F.usd(p.cpm)}</b></div><div class="ft"><span>Plan: ${F.usd(pl.cpm)}</span><em>${dif > .005 ? F.pct(dif) + ' por debajo del plan' : 'En línea con el plan'}</em></div></div>
       </div>`; };
-  document.getElementById('kpiCards').innerHTML = kpiMeta('fb') + kpiMeta('ig') + `<div class="card kp" style="--c:#111"><div class="hd">${icon('tt')}<b>TikTok</b><span>${F.usd(PLAN.tt.ppto)} plan</span></div>
+  document.getElementById('kpiCards').innerHTML = kpiMeta('fb') + kpiMeta('ig') + `<div class="card kp" style="--c:#111"><div class="hd">${icon('tt')}<b>TikTok</b><span>${F.usd(PLAN.tt.ppto)} asignado</span></div>
     ${kr('Views', TTT.views, PLAN.tt.views, 'var(--tt-r)')}${kr('Seguidores', TTT.seg, PLAN.tt.seguidores, '#0fb5b0')}
     <div class="kr" style="--c:var(--tt-r)"><div class="t"><span>Costo por view</span><b class="num">${F.usd4(TTT.cpv)}</b></div><div class="ft"><span>${F.int(TTT.perfil)} visitas al perfil</span><em>${F.int(TTT.likes)} me gusta</em></div></div>
     <p class="note">Datos de TikTok al ${F.fecha(TT.diario[TT.diario.length - 1].fecha)}.</p></div>`;
@@ -498,9 +499,9 @@ section.sec { padding: 46px 0 8px; scroll-margin-top: 70px; }
   // Inversión
   { const R = 92, C = 2 * Math.PI * R, cols = ['var(--pk)', 'var(--pu)', 'var(--or)']; let off = 0;
     const arcs = ['fb', 'ig', 'tt'].map((k, i) => { const fr = 1 / 3, s = `<circle cx="120" cy="120" r="${R}" fill="none" stroke="${cols[i]}" stroke-width="44" stroke-dasharray="${fr * C - 3} ${C}" stroke-dashoffset="${-off}" transform="rotate(-90 120 120)"></circle>`; off += fr * C; return s; }).join('');
-    document.getElementById('donut').innerHTML = `<svg viewBox="0 0 240 240" role="img" aria-label="Distribución del presupuesto: un tercio por plataforma"><circle cx="120" cy="120" r="${R}" fill="none" stroke="var(--ink)" stroke-width="50"></circle>${arcs}</svg><div class="c"><div><small>Presupuesto total</small><b>${F.usd(PLAN.fb.ppto * 3)}</b><small>33.3% por canal</small></div></div>`;
+    document.getElementById('donut').innerHTML = `<svg viewBox="0 0 240 240" role="img" aria-label="Distribución de la inversión: un tercio por plataforma"><circle cx="120" cy="120" r="${R}" fill="none" stroke="var(--ink)" stroke-width="50"></circle>${arcs}</svg><div class="c"><div><small>Inversión total</small><b>${F.usd(PLAN.fb.ppto * 3)}</b><small>33.3% por canal</small></div></div>`;
     const rows = [['fb', P.fb.T.costo], ['ig', P.ig.T.costo], ['tt', TTT.costo]];
-    document.getElementById('invRows').innerHTML = `<div class="irow hd"><span>Plataforma</span><span>Consumo sobre lo asignado</span><span style="text-align:right">Consumo</span><span style="text-align:right">Plan</span></div>`
+    document.getElementById('invRows').innerHTML = `<div class="irow hd"><span>Plataforma</span><span>Consumo sobre lo asignado</span><span style="text-align:right">Consumo</span><span style="text-align:right">Asignado</span></div>`
       + rows.map(([k, v], i) => `<div class="irow" style="--c:${['var(--pk)', 'var(--pu)', 'var(--or)'][i]}"><span class="p">${icon(k)}${PN[k]}</span><div class="bar"><i data-w="${v / PLAN[k].ppto * 100}"></i></div><b class="num">${F.usd(v)}</b><b class="num">${F.usd(PLAN[k].ppto)}</b></div>`).join('')
       + `<div class="irow tot"><span class="p">Total</span><span></span><b class="num">${F.usd(consumo)}</b><b class="num">${F.usd(PLAN.fb.ppto * 3)}</b></div>`; }
 
